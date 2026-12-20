@@ -1,0 +1,628 @@
+Generic Name,Drug Class,Common International Brands,Used For,Typical Status (varies by country)
+Acamprosate,Anti-craving agent,Campral,Maintaining abstinence in alcohol dependence,Rx
+Acarbose,Alpha-glucosidase inhibitor,"Precose, Glucobay",Type 2 diabetes (slows carbohydrate absorption),Rx
+Acetazolamide,Carbonic anhydrase inhibitor,Diamox,"Glaucoma, altitude sickness, epilepsy",Rx
+Acetylcysteine,Mucolytic / antidote,"NAC, Fluimucil, Mucomix","Thick mucus in chest disease, paracetamol overdose antidote",Rx / OTC
+Activated charcoal,Adsorbent / antidote,"Carbomix, Actidose","Poisoning and overdose (hospital), gas relief",OTC / Rx
+Acyclovir (Aciclovir),Antiviral,"Zovirax, Acivir","Herpes simplex, shingles, chickenpox",Rx
+Adalimumab,TNF inhibitor (biologic),"Humira, Exemptia","Rheumatoid arthritis, Crohn's disease, psoriasis",Rx (specialist)
+Adapalene,Topical retinoid,"Differin, Adaferin",Acne vulgaris,OTC / Rx
+Adenosine,Antiarrhythmic,"Adenocard, Adenoscan",Termination of supraventricular tachycardia,Rx (hospital use)
+Adrenaline (Epinephrine),Sympathomimetic,"EpiPen, Adrenalin","Anaphylaxis, cardiac arrest, severe asthma",Rx / emergency auto-injector
+Agomelatine,Melatonergic antidepressant,Valdoxan,Major depression,Rx
+Albendazole,Anthelmintic,"Albenza, Zentel","Deworming: roundworm, hookworm, tapeworm",Rx / OTC
+Alendronate,Bisphosphonate,"Fosamax, Osteofos",Osteoporosis,Rx
+Alfuzosin,Alpha blocker,"Uroxatral, Alfusin",Enlarged prostate symptoms,Rx
+Allopurinol,Xanthine oxidase inhibitor,"Zyloprim, Zyloric","Prevention of gout attacks, high uric acid",Rx
+Alprazolam,Benzodiazepine,"Xanax, Alprax",Short-term anxiety and panic disorder,Rx (controlled)
+Alteplase,Thrombolytic,"Activase, Actilyse","Acute ischaemic stroke, heart attack, pulmonary embolism",Rx (hospital use)
+Amantadine,Antiviral / dopaminergic,"Symmetrel, Gocovri","Parkinson's disease, dyskinesia, influenza A",Rx
+Ambroxol,Mucolytic / expectorant,"Mucosolvan, Ambrodil",Cough with thick mucus,OTC / Rx
+Amikacin,Aminoglycoside antibiotic,"Amikin, Mikacin","Resistant Gram-negative infections, drug-resistant TB",Rx (hospital use)
+Amiodarone,Antiarrhythmic,"Cordarone, Pacerone",Ventricular and atrial arrhythmias,Rx
+Amisulpride,Atypical antipsychotic,"Solian, Amipride","Schizophrenia, dysthymia",Rx
+Amitriptyline,Tricyclic antidepressant,"Elavil, Tryptomer","Depression, nerve pain, migraine prevention",Rx
+Amlodipine,Calcium channel blocker,"Norvasc, Amlong","High blood pressure, angina",Rx
+Amoxicillin,Penicillin antibiotic,"Amoxil, Moxatag","Ear, throat, chest, urinary and dental infections",Rx
+Amoxicillin + Clavulanic acid,Penicillin antibiotic + beta-lactamase inhibitor,"Augmentin, Clavulin","Sinus, chest, skin and urinary infections",Rx
+Amphotericin B,Antifungal (polyene),"AmBisome, Fungizone","Severe systemic fungal infections, visceral leishmaniasis",Rx (hospital use)
+Ampicillin,Penicillin antibiotic,"Principen, Omnipen","Respiratory, urinary and meningeal infections",Rx
+Anastrozole,Aromatase inhibitor,"Arimidex, Anabrez",Postmenopausal breast cancer,Rx
+Anti-rabies immunoglobulin,Immunoglobulin,"HyperRAB, Kamrab, Rabishield",Post-exposure protection after animal bites,Rx (hospital use)
+Anti-snake venom (polyvalent),Antivenom,"Polyvalent ASV, CroFab, Anavip",Snakebite envenomation,Rx (hospital use)
+Apixaban,Anticoagulant (DOAC),"Eliquis, Apigat","Atrial fibrillation stroke prevention, DVT and PE treatment",Rx
+Aprepitant,NK1 antagonist,Emend,Chemotherapy-induced nausea and vomiting,Rx
+Aripiprazole,Atypical antipsychotic,"Abilify, Arip","Schizophrenia, bipolar disorder, depression adjunct",Rx
+Artemether + Lumefantrine,Antimalarial,"Coartem, Riamet",Treatment of uncomplicated malaria,Rx
+Artesunate,Antimalarial (injection),Artesunate for injection,Severe malaria,Rx (hospital use)
+Aspirin (Acetylsalicylic acid),NSAID / antiplatelet,"Bayer Aspirin, Disprin, Ecosprin","Pain, fever; low dose to prevent heart attack and stroke",OTC
+Atenolol,Beta blocker,"Tenormin, Aten","High blood pressure, angina, post-heart-attack care",Rx
+Atomoxetine,Non-stimulant ADHD drug,"Strattera, Attentin",ADHD,Rx
+Atorvastatin,Statin,"Lipitor, Atorva","High cholesterol, prevention of heart attack and stroke",Rx
+Atovaquone + Proguanil,Antimalarial,Malarone,Malaria prevention for travellers and treatment,Rx
+Atracurium,Muscle relaxant,"Tracrium, Atrilon",Muscle relaxation during surgery and ICU,Rx (hospital use)
+Atropine,Anticholinergic,"AtroPen, Atropine sulfate","Slow heart rate, organophosphate poisoning, pre-anaesthesia",Rx
+Azathioprine,Immunosuppressant,"Imuran, Azoran","Organ transplant, autoimmune diseases",Rx
+Azelaic acid,Topical agent,"Finacea, Skinoren, Aziderm","Acne, rosacea, pigmentation",Rx
+Azelastine,Antihistamine (nasal / eye),"Astelin, Optivar","Allergic rhinitis, allergic conjunctivitis",Rx / OTC
+Azithromycin,Macrolide antibiotic,"Zithromax, Z-Pak, Azithral","Respiratory infections, some sexually transmitted infections",Rx
+Aztreonam,Monobactam,Azactam,Gram-negative infections in penicillin-allergic patients,Rx (hospital use)
+Baclofen,Muscle relaxant,"Lioresal, Gablofen",Spasticity in multiple sclerosis and spinal cord injury,Rx
+Baloxavir,Antiviral,Xofluza,Influenza (single-dose treatment),Rx
+BCG vaccine,Vaccine,BCG Vaccine,Tuberculosis prevention in infants,Rx (immunisation programme)
+Beclometasone,Inhaled corticosteroid,"Qvar, Clenil, Beclate","Long-term asthma control, allergic rhinitis (nasal)",Rx
+Bedaquiline,Anti-tuberculosis,Sirturo,Multi-drug-resistant tuberculosis,Rx (specialist)
+Benzathine benzylpenicillin,Penicillin antibiotic (injection),"Bicillin L-A, Penidure","Syphilis, rheumatic fever prevention, strep throat",Rx
+Benzonatate,Cough suppressant,Tessalon,Dry irritating cough,Rx
+Benzoyl peroxide,Topical antibacterial,"Clearasil, PanOxyl, Benzac",Mild to moderate acne,OTC
+Benztropine,Anticholinergic,Cogentin,"Parkinsonism, antipsychotic side effects",Rx
+Benzyl benzoate,Antiparasitic (topical),"Ascabiol, Scabiol",Scabies,OTC / Rx
+Betahistine,Histamine analogue,"Serc, Vertin","Meniere's disease, vertigo",Rx
+Betamethasone,Topical corticosteroid (potent),"Betnovate, Diprosone","Eczema, dermatitis, psoriasis, itching",Rx
+Bevacizumab,Monoclonal antibody,"Avastin, Bevatas","Colorectal, lung, kidney, ovarian cancers",Rx (specialist)
+Bicalutamide,Anti-androgen,"Casodex, Bicalox",Prostate cancer,Rx
+Bilastine,Antihistamine,"Bilaxten, Bilagrafe","Allergic rhinitis, hives",Rx
+Biotin (Vitamin B7),Vitamin,"Biotin, Biocalm","Hair and nail health, biotin deficiency",OTC
+Bisacodyl,Stimulant laxative,Dulcolax,"Short-term constipation, bowel preparation",OTC
+Bismuth subsalicylate,Antidiarrhoeal / antacid,"Pepto-Bismol, Kaopectate","Upset stomach, traveller's diarrhoea, H. pylori (combination)",OTC
+Bisoprolol,Beta blocker,"Concor, Cardicor, Bisoheart","High blood pressure, heart failure, angina",Rx
+Bortezomib,Proteasome inhibitor,"Velcade, Bortenat",Multiple myeloma,Rx (specialist)
+Bosentan,Endothelin receptor antagonist,Tracleer,Pulmonary arterial hypertension,Rx (specialist)
+Brimonidine,Alpha-2 agonist (eye drops),"Alphagan, Brimodin","Glaucoma, redness relief (low dose)",Rx / OTC (low dose)
+Bromocriptine,Dopamine agonist,"Parlodel, Cycloset","High prolactin, Parkinson's disease, acromegaly",Rx
+Budesonide,Inhaled corticosteroid,"Pulmicort, Budecort",Long-term control of asthma,Rx
+Bumetanide,Loop diuretic,Bumex,"Oedema in heart, liver and kidney disease",Rx
+Bupivacaine,Local anaesthetic,"Marcaine, Sensorcaine","Nerve blocks, spinal and epidural anaesthesia",Rx (hospital use)
+Buprenorphine,Partial opioid agonist,"Subutex, Suboxone, Butrans","Opioid dependence treatment, chronic pain",Rx (controlled)
+Bupropion,Atypical antidepressant,"Wellbutrin, Zyban","Depression, smoking cessation",Rx
+Buspirone,Anxiolytic,"Buspar, Busirone",Generalised anxiety disorder,Rx
+Cabergoline,Dopamine agonist,"Dostinex, Cabgolin","High prolactin, prolactinoma",Rx
+Calcipotriol,Vitamin D analogue (topical),"Dovonex, Daivonex, Enstilar",Plaque psoriasis,Rx
+Calcitonin,Hormone,Miacalcic,"Osteoporosis, Paget's disease, high calcium",Rx
+Calcium carbonate / Antacids,Antacid,"Tums, Rennie, Gaviscon",Quick relief from heartburn and indigestion,OTC
+Calcium gluconate,Mineral / antidote,Calcium gluconate injection,"Low blood calcium, hyperkalaemia, calcium channel blocker overdose",Rx (hospital use)
+Canagliflozin,SGLT2 inhibitor,Invokana,"Type 2 diabetes, cardiovascular and kidney protection",Rx
+Candesartan,Angiotensin receptor blocker,"Atacand, Candesar","High blood pressure, heart failure",Rx
+Capecitabine,Antimetabolite,"Xeloda, Capecitabine",Colorectal and breast cancers,Rx (specialist)
+Capsaicin,Topical analgesic,"Zostrix, Qutenza","Nerve pain, arthritis, muscle aches",OTC / Rx (high strength)
+Captopril,ACE inhibitor,"Capoten, Angiopril","High blood pressure, heart failure, diabetic kidney disease",Rx
+Carbamazepine,Anticonvulsant,"Tegretol, Zen","Epilepsy, trigeminal neuralgia, bipolar disorder",Rx
+Carbamide peroxide,Ear wax softener,"Debrox, Cerumol",Earwax removal,OTC
+Carbimazole,Antithyroid,"Neo-Mercazole, Neomercazole",Overactive thyroid (hyperthyroidism),Rx
+Carbocisteine,Mucolytic,"Mucodyne, Mucinac","Productive cough, COPD",Rx / OTC
+Carboplatin,Platinum chemotherapy,"Paraplatin, Kemocarb",Ovarian and lung cancers,Rx (specialist)
+Carboprost,Prostaglandin,"Hemabate, Carboprost",Postpartum haemorrhage,Rx (hospital use)
+Carboxymethylcellulose / Hypromellose,Lubricant (eye drops),"Refresh Tears, Tear Naturale, Systane",Dry eyes,OTC
+Carisoprodol,Muscle relaxant,Soma,Acute low back pain and muscle spasm,Rx (controlled in some countries)
+Carvedilol,Beta blocker,"Coreg, Carca","Heart failure, high blood pressure",Rx
+Caspofungin,Antifungal (echinocandin),Cancidas,Invasive candidiasis and aspergillosis,Rx (hospital use)
+Cefaclor,2nd-gen cephalosporin,"Ceclor, Kefral","Ear, throat and chest infections",Rx
+Cefadroxil,1st-gen cephalosporin,"Duricef, Droxyl","Skin, throat and urinary infections",Rx
+Cefazolin,1st-gen cephalosporin,"Ancef, Kefzol","Surgical prophylaxis, skin and bone infections",Rx (hospital use)
+Cefepime,4th-gen cephalosporin,"Maxipime, Cefepime","Severe pneumonia, febrile neutropenia, sepsis",Rx (hospital use)
+Cefixime,3rd-gen cephalosporin,"Suprax, Taxim-O, Zifi","Typhoid, urinary, ear and throat infections",Rx
+Cefoperazone + Sulbactam,Cephalosporin + inhibitor,"Sulperazon, Magnex",Severe hospital-acquired infections,Rx (hospital use)
+Cefotaxime,3rd-gen cephalosporin (injection),"Claforan, Taxim","Serious bacterial infections, meningitis, sepsis",Rx (hospital use)
+Cefpodoxime,3rd-gen cephalosporin,"Vantin, Cepodem","Respiratory, urinary and skin infections",Rx
+Ceftaroline,5th-gen cephalosporin,Teflaro,"MRSA skin infections, community pneumonia",Rx (hospital use)
+Ceftazidime,3rd-gen cephalosporin (injection),"Fortum, Tazicef",Pseudomonas and hospital-acquired infections,Rx (hospital use)
+Ceftriaxone,3rd-gen cephalosporin (injection),"Rocephin, Monocef","Meningitis, pneumonia, typhoid, gonorrhoea, sepsis",Rx
+Cefuroxime,2nd-gen cephalosporin,"Zinnat, Ceftin, Ceftum","Chest, ear, sinus, skin and Lyme infections",Rx
+Celecoxib,COX-2 inhibitor,Celebrex,Osteoarthritis and rheumatoid arthritis pain,Rx
+Cephalexin,Cephalosporin antibiotic,"Keflex, Cefalexin","Skin, bone and urinary infections",Rx
+Cetirizine,Antihistamine,"Zyrtec, Cetzine","Allergic rhinitis, hives, itching",OTC
+Chloramphenicol,Broad-spectrum antibiotic,"Chloromycetin, Chloroptic eye drops","Typhoid, meningitis, eye infections",Rx
+Chloroquine,Antimalarial,"Aralen, Lariago","Malaria (sensitive strains), amoebic liver abscess",Rx
+Chlorpheniramine,Antihistamine,"Piriton, Chlor-Trimeton","Hay fever, allergy, itching, cold symptoms",OTC
+Chlorpromazine,Typical antipsychotic,"Thorazine, Largactil","Schizophrenia, severe nausea, hiccups",Rx
+Chlorthalidone,Thiazide-like diuretic,"Hygroton, Thalitone","High blood pressure, oedema",Rx
+Chlorzoxazone,Muscle relaxant,"Parafon Forte, Lorzone",Muscle spasm and pain,Rx
+Ciclesonide,Inhaled corticosteroid,"Alvesco, Omnaris","Asthma control, allergic rhinitis",Rx
+Cilostazol,Antiplatelet / vasodilator,"Pletal, Ciloxan",Intermittent claudication,Rx
+Cinnarizine,Antihistamine / antivertigo,"Stugeron, Vertigon","Motion sickness, vertigo, circulation disorders",OTC / Rx
+Ciprofloxacin,Fluoroquinolone antibiotic,"Cipro, Ciplox","Urinary, stomach and some respiratory infections",Rx
+Cisplatin,Platinum chemotherapy,"Platinol, Cisplatin","Testicular, ovarian, lung, bladder and head-neck cancers",Rx (specialist)
+Citalopram,SSRI antidepressant,"Celexa, Cipramil",Depression and anxiety,Rx
+Clarithromycin,Macrolide antibiotic,"Biaxin, Klacid","Respiratory infections, H. pylori eradication",Rx
+Clindamycin,Lincosamide antibiotic,"Cleocin, Dalacin","Skin, bone and dental infections, acne (topical)",Rx
+Clobazam,Benzodiazepine,"Frisium, Onfi, Clozam","Epilepsy adjunct, short-term anxiety",Rx (controlled)
+Clobetasol,Topical corticosteroid (very potent),"Dermovate, Temovate, Tenovate","Severe eczema, psoriasis, lichen planus",Rx
+Clofazimine,Anti-leprosy,Lamprene,"Leprosy, drug-resistant TB",Rx (specialist)
+Clomiphene,Ovulation inducer,"Clomid, Siphene",Female infertility due to anovulation,Rx
+Clomipramine,Tricyclic antidepressant,"Anafranil, Clofranil","Obsessive-compulsive disorder, depression",Rx
+Clonazepam,Benzodiazepine,"Klonopin, Rivotril, Clonotril","Seizure disorders, panic disorder",Rx (controlled)
+Clonidine,Alpha-2 agonist,"Catapres, Arkamin","High blood pressure, ADHD, opioid withdrawal",Rx
+Clopidogrel,Antiplatelet,Plavix,"Prevents clots after heart attack, stent or stroke",Rx
+Clotrimazole,Antifungal (topical),"Canesten, Candid","Ringworm, athlete's foot, vaginal yeast infection",OTC
+Clotrimazole ear drops,Antifungal (ear),"Candibiotic, Clotrim ear",Fungal ear infection (otomycosis),Rx
+Cloxacillin,Penicillin antibiotic,"Cloxapen, Tegopen",Staphylococcal infections,Rx
+Clozapine,Atypical antipsychotic,"Clozaril, Lozapin",Treatment-resistant schizophrenia,Rx (specialist)
+Co-trimoxazole (Sulfamethoxazole + Trimethoprim),Sulfonamide antibiotic,"Bactrim, Septra, Septran","Urinary and respiratory infections, pneumocystis pneumonia",Rx
+Coal tar,Keratolytic / anti-inflammatory,"Neutrogena T/Gel, Polytar",Psoriasis and severe dandruff,OTC
+Codeine,Opioid analgesic / antitussive,"Codeine phosphate, Tylenol with Codeine","Moderate pain, cough suppression",Rx (controlled)
+Coenzyme Q10 (Ubiquinone),Supplement,"CoQ10, Ubiquinol","Heart health, statin muscle pain support",OTC
+Colchicine,Anti-gout,"Colcrys, Mitigare","Gout flares, familial Mediterranean fever",Rx
+Colistin (Polymyxin E),Polymyxin antibiotic,"Coly-Mycin M, Colistimethate",Last-resort for multi-drug-resistant Gram-negative infections,Rx (hospital use)
+Combined oral contraceptive (Ethinylestradiol + progestin),Hormonal contraceptive,"Yaz, Microgynon, Mala-D","Pregnancy prevention, cycle regulation",Rx / OTC (some countries)
+COVID-19 vaccine,Vaccine,"Comirnaty, Spikevax, Covishield, Covaxin",COVID-19 prevention,Rx (immunisation programme)
+Crotamiton,Antipruritic / scabicide,Eurax,"Itching, scabies",OTC / Rx
+Cyclobenzaprine,Muscle relaxant,"Flexeril, Amrix",Muscle spasm from acute injuries,Rx
+Cyclopentolate,Cycloplegic (eye drops),"Cyclogyl, Cyclomid","Eye examination, uveitis",Rx
+Cyclophosphamide,Alkylating agent,"Cytoxan, Endoxan","Lymphoma, leukaemia, breast cancer, lupus nephritis",Rx (specialist)
+Cyclosporine,Immunosuppressant,"Neoral, Sandimmune, Restasis (eye)","Organ transplant, psoriasis, dry eye (eye drops)",Rx
+Cyproheptadine,Antihistamine / appetite stimulant,"Periactin, Practin","Allergy, appetite stimulation, serotonin syndrome",Rx
+Cytarabine,Antimetabolite,"Cytosar, Ara-C",Acute myeloid leukaemia,Rx (specialist)
+Dabigatran,Anticoagulant (DOAC),Pradaxa,"Atrial fibrillation stroke prevention, DVT and PE",Rx
+Dantrolene,Muscle relaxant,"Dantrium, Ryanodex","Malignant hyperthermia, spasticity",Rx (hospital use)
+Dapagliflozin,SGLT2 inhibitor,"Farxiga, Forxiga","Type 2 diabetes, heart failure, chronic kidney disease",Rx
+Dapsone,Antibacterial,"Aczone, Dapsone","Leprosy, dermatitis herpetiformis, acne (gel)",Rx
+Daptomycin,Lipopeptide antibiotic,Cubicin,"Complicated skin infections, bloodstream infections",Rx (hospital use)
+Deferasirox,Iron chelator,"Exjade, Jadenu, Asunra",Iron overload from repeated transfusions,Rx (specialist)
+Deferoxamine (Desferrioxamine),Iron chelator,Desferal,"Iron poisoning, transfusion iron overload",Rx (hospital use)
+Denosumab,Monoclonal antibody,"Prolia, Xgeva","Osteoporosis, bone metastases",Rx (specialist)
+Desloratadine,Antihistamine,"Clarinex, Aerius, Deslor","Allergic rhinitis, hives",OTC / Rx
+Desmopressin,Vasopressin analogue,"DDAVP, Minirin","Diabetes insipidus, bedwetting, haemophilia A",Rx
+Desvenlafaxine,SNRI antidepressant,"Pristiq, Desval",Major depression,Rx
+Dexamethasone,Corticosteroid,"Decadron, Dexona","Severe inflammation, brain swelling, COVID-19 (severe), nausea in chemotherapy",Rx
+Dexamfetamine (Dextroamphetamine),CNS stimulant,"Dexedrine, Zenzedi","ADHD, narcolepsy",Rx (controlled)
+Dexketoprofen,NSAID,"Keral, Enantyum","Acute pain, dental and period pain",Rx
+Dexlansoprazole,Proton pump inhibitor,Dexilant,"Erosive oesophagitis, GERD",Rx
+Dexmedetomidine,Sedative,"Precedex, Dexem",ICU and procedural sedation,Rx (hospital use)
+Dextromethorphan,Cough suppressant,"Robitussin DM, Delsym",Dry cough,OTC
+Dextrose (Glucose) solution,IV fluid / carbohydrate,"D5W, Glucose 5%, Dextrose 50%","Low blood sugar, fluid and energy replacement",Rx (hospital use)
+Diazepam,Benzodiazepine,Valium,"Anxiety, muscle spasm, seizures, alcohol withdrawal",Rx (controlled)
+Diclofenac,NSAID,"Voltaren, Cataflam, Voveran","Joint and muscle pain, arthritis, sprains",Rx (gel often OTC)
+Dicloxacillin,Penicillin antibiotic,Dynapen,Staphylococcal skin and soft tissue infections,Rx
+Dicyclomine,Antispasmodic,"Bentyl, Cyclopam","Irritable bowel syndrome, abdominal spasm",Rx
+Digoxin,Cardiac glycoside,"Lanoxin, Digitek","Atrial fibrillation rate control, heart failure",Rx
+Diltiazem,Calcium channel blocker,"Cardizem, Dilzem","Angina, high blood pressure, atrial fibrillation rate control",Rx
+Dimercaprol (BAL),Chelating agent,BAL in Oil,"Arsenic, mercury and gold poisoning",Rx (hospital use)
+Diphenhydramine,Sedating antihistamine,Benadryl,"Allergies, itching, motion sickness, short-term sleep aid",OTC
+Disulfiram,Alcohol deterrent,"Antabuse, Esperal",Alcohol dependence,Rx
+Dobutamine,Inotrope,Dobutrex,"Acute heart failure, cardiogenic shock",Rx (hospital use)
+Docetaxel,Taxane chemotherapy,Taxotere,"Breast, prostate, lung and stomach cancers",Rx (specialist)
+Dolutegravir,Antiretroviral (integrase inhibitor),"Tivicay, Dovato",HIV infection (first-line in many countries),Rx
+Domperidone,Antiemetic / prokinetic,"Motilium, Domstal","Nausea, bloating, delayed stomach emptying",Rx (not approved in the US)
+Donepezil,Cholinesterase inhibitor,"Aricept, Donep",Alzheimer's disease dementia,Rx
+Dopamine,Vasopressor,Intropin,"Shock, low blood pressure, heart failure support",Rx (hospital use)
+Dorzolamide,Carbonic anhydrase inhibitor (eye drops),"Trusopt, Dorzox",Glaucoma,Rx
+Doxazosin,Alpha blocker,"Cardura, Doxacard","High blood pressure, enlarged prostate",Rx
+Doxorubicin,Anthracycline chemotherapy,"Adriamycin, Doxil","Breast cancer, lymphoma, sarcoma, leukaemia",Rx (specialist)
+Doxycycline,Tetracycline antibiotic,"Vibramycin, Doryx","Acne, respiratory infections, malaria prevention, Lyme disease",Rx
+DTP / DTaP vaccine,Vaccine,"Infanrix, Boostrix, Tripedia","Diphtheria, tetanus and pertussis prevention",Rx (immunisation programme)
+Dulaglutide,GLP-1 agonist,Trulicity,Type 2 diabetes,Rx
+Duloxetine,SNRI antidepressant,"Cymbalta, Duzela","Depression, anxiety, diabetic nerve pain, fibromyalgia",Rx
+Dutasteride,5-alpha reductase inhibitor,"Avodart, Duprost",Enlarged prostate (BPH),Rx
+Dydrogesterone,Progestogen,Duphaston,"Threatened miscarriage, endometriosis, irregular periods",Rx
+Ebastine,Antihistamine,"Kestine, Ebast","Allergic rhinitis, hives",Rx
+Efavirenz,Antiretroviral (NNRTI),"Sustiva, Stocrin",HIV infection,Rx
+Empagliflozin,SGLT2 inhibitor,Jardiance,"Type 2 diabetes, heart failure, chronic kidney disease",Rx
+Emtricitabine + Tenofovir,Antiretroviral combination,"Truvada, Descovy",HIV treatment and pre-exposure prophylaxis (PrEP),Rx
+Enalapril,ACE inhibitor,"Vasotec, Envas","High blood pressure, heart failure",Rx
+Enoxaparin,Low-molecular-weight heparin,"Lovenox, Clexane","DVT prevention and treatment, acute coronary syndrome",Rx
+Entecavir,Antiviral (hepatitis B),"Baraclude, Entavir",Chronic hepatitis B,Rx
+Eplerenone,Potassium-sparing diuretic,Inspra,"Heart failure after heart attack, hypertension",Rx
+Erlotinib,Tyrosine kinase inhibitor,"Tarceva, Erlonat",EGFR-mutated non-small cell lung cancer,Rx (specialist)
+Ertapenem,Carbapenem,Invanz,"Complicated abdominal, pelvic and skin infections",Rx (hospital use)
+Erythromycin,Macrolide antibiotic,"Ery-Tab, Erythrocin","Respiratory and skin infections, alternative to penicillin",Rx
+Escitalopram,SSRI antidepressant,"Lexapro, Cipralex, Nexito",Depression and anxiety disorders,Rx
+Esomeprazole,Proton pump inhibitor,"Nexium, Nexpro","Acid reflux (GERD), ulcers",OTC / Rx
+Estradiol,Estrogen,"Estrace, Progynova, Climara","Menopausal symptoms, hormone replacement",Rx
+Etanercept,TNF inhibitor (biologic),Enbrel,"Rheumatoid arthritis, ankylosing spondylitis, psoriasis",Rx (specialist)
+Ethambutol,Anti-tuberculosis,Myambutol,Tuberculosis,Rx
+Etodolac,NSAID,"Lodine, Etova",Osteoarthritis and rheumatoid arthritis,Rx
+Etomidate,General anaesthetic,Amidate,Induction of anaesthesia,Rx (hospital use)
+Etonogestrel implant,Hormonal contraceptive,"Nexplanon, Implanon",Long-acting contraception (up to 3 years),Rx
+Etoposide,Topoisomerase inhibitor,"VePesid, Toposar","Lung and testicular cancers, lymphoma",Rx (specialist)
+Etoricoxib,COX-2 inhibitor,"Arcoxia, Nucoxia","Arthritis, gout flares, ankylosing spondylitis",Rx
+Evolocumab,PCSK9 inhibitor,Repatha,"Very high cholesterol, familial hypercholesterolaemia",Rx (specialist)
+Ezetimibe,Cholesterol absorption inhibitor,"Zetia, Ezedoc",High cholesterol (add-on to statins),Rx
+Famciclovir,Antiviral,Famvir,"Shingles, genital herpes",Rx
+Famotidine,H2 blocker,"Pepcid, Famocid",Heartburn and acid indigestion,OTC / Rx
+Febuxostat,Xanthine oxidase inhibitor,"Uloric, Febutaz","Chronic gout, high uric acid",Rx
+Felodipine,Calcium channel blocker,"Plendil, Felogard",High blood pressure,Rx
+Fenofibrate,Fibrate,"Tricor, Lipanthyl, Fenolip",High triglycerides,Rx
+Fentanyl,Opioid analgesic,"Duragesic patch, Actiq, Sublimaze","Severe and cancer pain, anaesthesia",Rx (controlled)
+Ferrous sulfate (Iron),Mineral supplement,"Feosol, Fefol, Ferrograd",Iron-deficiency anaemia,OTC
+Fexofenadine,Antihistamine,"Allegra, Telfast","Seasonal allergies, hives",OTC
+Finasteride,5-alpha reductase inhibitor,"Propecia, Proscar, Finpro","Male pattern hair loss, enlarged prostate",Rx
+Flavoxate,Urinary antispasmodic,"Urispas, Flavospas","Painful urination, bladder spasm",Rx
+Flecainide,Antiarrhythmic,Tambocor,"Supraventricular arrhythmias, atrial fibrillation",Rx
+Flucloxacillin,Penicillin antibiotic,"Floxapen, Staphylex",Staphylococcal skin and bone infections,Rx
+Fluconazole,Antifungal,"Diflucan, Zocon","Yeast infections, thrush, fungal infections",Rx / OTC (single dose in some countries)
+Fludrocortisone,Mineralocorticoid,Florinef,"Addison's disease, orthostatic hypotension",Rx
+Flumazenil,Benzodiazepine antagonist,"Anexate, Romazicon",Reverses benzodiazepine sedation or overdose,Rx (hospital use)
+Flunarizine,Calcium channel blocker,"Sibelium, Flunarin","Migraine prevention, vertigo",Rx
+Fluorouracil (5-FU),Antimetabolite,"Adrucil, Efudex (topical)","Colorectal, breast and stomach cancers, skin cancer (topical)",Rx (specialist)
+Fluoxetine,SSRI antidepressant,"Prozac, Sarafem, Fludac","Depression, OCD, bulimia, panic disorder",Rx
+Flurbiprofen,NSAID,"Ansaid, Strepsils Intensive","Arthritis, sore throat lozenges",Rx / OTC
+Fluticasone (nasal),Corticosteroid (nasal),"Flonase, Flixonase","Allergic rhinitis, nasal congestion",OTC / Rx
+Fluticasone + Salmeterol,Inhaled steroid + long-acting bronchodilator,"Advair, Seretide",Maintenance treatment of asthma and COPD,Rx
+Fluvoxamine,SSRI antidepressant,"Luvox, Faverin","Obsessive-compulsive disorder, depression",Rx
+Folic acid (Vitamin B9),Vitamin,Folvite,"Prevention of neural tube defects in pregnancy, anaemia",OTC / Rx
+Fomepizole,Antidote,Antizol,Methanol and ethylene glycol poisoning,Rx (hospital use)
+Formoterol,Long-acting beta agonist,"Foradil, Oxis",Maintenance treatment of asthma and COPD,Rx
+Fosfomycin,Phosphonic acid antibiotic,"Monurol, Fosfocin",Uncomplicated urinary tract infection,Rx
+Furosemide,Loop diuretic,Lasix,"Fluid retention (oedema) in heart, liver and kidney disease",Rx
+Fusidic acid,Antibiotic,"Fucidin, Fucibet","Skin infections, impetigo",Rx / OTC (some countries)
+Gabapentin,Anticonvulsant,"Neurontin, Gabapin","Nerve pain, epilepsy",Rx
+Galantamine,Cholinesterase inhibitor,"Razadyne, Reminyl",Mild to moderate Alzheimer's disease,Rx
+Ganciclovir,Antiviral,"Cytovene, Valcyte (valganciclovir)",Cytomegalovirus infections in transplant and HIV patients,Rx (hospital use)
+Gefitinib,Tyrosine kinase inhibitor,"Iressa, Geftinat",EGFR-mutated non-small cell lung cancer,Rx (specialist)
+Gemcitabine,Antimetabolite,"Gemzar, Gemita","Pancreatic, lung, bladder and ovarian cancers",Rx (specialist)
+Gemfibrozil,Fibrate,Lopid,"High triglycerides, mixed dyslipidaemia",Rx
+Gentamicin,Aminoglycoside antibiotic,"Garamycin, Genticyn","Serious Gram-negative infections, sepsis, eye/ear drops",Rx
+Glibenclamide (Glyburide),Sulfonylurea,"Daonil, Diabeta",Type 2 diabetes,Rx
+Gliclazide,Sulfonylurea,"Diamicron, Reclide",Type 2 diabetes,Rx
+Glimepiride,Sulfonylurea,Amaryl,Type 2 diabetes,Rx
+Glipizide,Sulfonylurea,"Glucotrol, Glynase",Type 2 diabetes,Rx
+Glucagon,Hormone,"GlucaGen, Gvoke",Severe low blood sugar emergency,Rx
+Glucosamine + Chondroitin,Supplement,"Cosamin DS, Flexi-Joint","Joint health, mild osteoarthritis",OTC
+Glycerin suppository,Osmotic laxative,Glycerol suppositories,Short-term relief of constipation,OTC
+Glyceryl trinitrate (Nitroglycerin),Nitrate,"Nitrostat, Angised, Nitrocontin",Immediate relief and prevention of angina,Rx
+Glycopyrrolate,Anticholinergic,"Robinul, Glycopyrronium","Reduces secretions before anaesthesia, drooling, peptic ulcer",Rx
+Granisetron,5-HT3 antagonist,"Kytril, Granicip",Chemotherapy-induced nausea and vomiting,Rx
+Griseofulvin,Antifungal,"Grifulvin V, Gris-PEG","Ringworm of scalp, skin and nails",Rx
+Guaifenesin,Expectorant,"Mucinex, Robitussin",Loosens mucus in chesty cough,OTC
+Haloperidol,Typical antipsychotic,"Haldol, Serenace","Schizophrenia, acute agitation, Tourette syndrome",Rx
+Heparin,Anticoagulant (injection),"Hep-Lock, Heparin sodium","Prevents and treats blood clots, dialysis, surgery",Rx (hospital use)
+Hepatitis B vaccine,Vaccine,"Engerix-B, Recombivax HB, Genevac B",Hepatitis B prevention,Rx (immunisation programme)
+HPV vaccine,Vaccine,"Gardasil, Cervarix, Cervavac",Prevention of cervical and other HPV-related cancers,Rx
+Hydralazine,Vasodilator,Apresoline,"Severe hypertension, heart failure (with nitrates)",Rx
+Hydrochlorothiazide,Thiazide diuretic,"Microzide, Aquazide","High blood pressure, mild fluid retention",Rx
+Hydrocodone,Opioid analgesic,"Vicodin, Norco",Moderate to severe pain,Rx (controlled)
+Hydrocortisone (oral / injection),Corticosteroid,"Cortef, Solu-Cortef","Adrenal insufficiency, severe allergy, shock",Rx
+Hydrocortisone cream,Topical corticosteroid (mild),"Cortaid, Cortizone-10","Itching, mild eczema, insect bites",OTC
+Hydromorphone,Opioid analgesic,"Dilaudid, Exalgo",Severe pain,Rx (controlled)
+Hydroquinone,Skin lightener,"Eldoquin, Melalite",Melasma and hyperpigmentation,Rx / OTC (low strength)
+Hydroxocobalamin,Cyanide antidote / vitamin B12,"Cyanokit, Neo-Cytamen","Cyanide poisoning, B12 deficiency",Rx (hospital use)
+Hydroxychloroquine,DMARD / antimalarial,"Plaquenil, HCQS","Rheumatoid arthritis, lupus, malaria",Rx
+Hydroxyurea (Hydroxycarbamide),Antimetabolite,"Hydrea, Droxia, Cytodrox","Sickle cell disease, chronic myeloid leukaemia",Rx
+Hydroxyzine,Antihistamine / anxiolytic,"Atarax, Vistaril","Itching, anxiety, pre-operative sedation",Rx
+Hyoscine butylbromide,Antispasmodic,Buscopan,"Abdominal cramps, IBS, renal and biliary colic",OTC / Rx
+Ibandronate,Bisphosphonate,"Boniva, Bondronat",Postmenopausal osteoporosis,Rx
+Ibuprofen,NSAID,"Advil, Motrin, Nurofen, Brufen","Pain, fever, inflammation, period cramps",OTC
+Imatinib,Tyrosine kinase inhibitor,"Gleevec, Glivec, Veenat","Chronic myeloid leukaemia, GIST",Rx (specialist)
+Imipenem + Cilastatin,Carbapenem,"Primaxin, Imipenem",Severe multi-drug-resistant infections,Rx (hospital use)
+Imipramine,Tricyclic antidepressant,Tofranil,"Depression, bedwetting in children",Rx
+Indapamide,Thiazide-like diuretic,"Lozol, Natrilix",High blood pressure,Rx
+Indomethacin,NSAID,"Indocin, Indocap","Gout, arthritis, patent ductus arteriosus in newborns",Rx
+Infliximab,TNF inhibitor (biologic),"Remicade, Inflectra","Crohn's disease, ulcerative colitis, rheumatoid arthritis",Rx (hospital use)
+Influenza vaccine,Vaccine,"Fluzone, Vaxigrip, Influvac",Seasonal flu prevention,Rx / pharmacy-administered
+Insulin (human and analogues),Hormone,"Lantus, Humulin, NovoRapid, Mixtard",Type 1 diabetes and advanced type 2 diabetes,Rx
+Ipratropium,Anticholinergic bronchodilator,"Atrovent, Ipravent","COPD, asthma exacerbations, runny nose (nasal)",Rx
+Irbesartan,Angiotensin receptor blocker,"Avapro, Irovel","High blood pressure, diabetic kidney disease",Rx
+Isoflurane,Inhaled anaesthetic,"Forane, Aerrane",Maintenance of general anaesthesia,Rx (hospital use)
+Isoniazid,Anti-tuberculosis,"Nydrazid, INH",Tuberculosis treatment and prevention,Rx
+Isosorbide dinitrate,Nitrate,"Isordil, Sorbitrate","Angina, heart failure",Rx
+Isosorbide mononitrate,Nitrate,"Imdur, Monoket, Ismo",Prevention of angina,Rx
+Isotretinoin,Oral retinoid,"Accutane, Roaccutane, Sotret",Severe acne (strict pregnancy precautions),Rx (specialist)
+Itraconazole,Antifungal (azole),"Sporanox, Itraspor","Nail and skin fungal infections, aspergillosis, histoplasmosis",Rx
+Ivabradine,Heart rate lowering agent,"Procoralan, Corlanor","Chronic heart failure, stable angina",Rx
+Ivermectin,Antiparasitic,"Stromectol, Soolantra","Scabies, river blindness, strongyloidiasis, lice",Rx
+Ketamine,General anaesthetic,"Ketalar, Ketmin","Anaesthesia, procedural sedation, treatment-resistant depression (esketamine)",Rx (controlled)
+Ketoconazole,Antifungal (azole),"Nizoral, Keto shampoo","Fungal skin infections, dandruff (shampoo)",Rx / OTC (shampoo)
+Ketoprofen,NSAID,"Orudis, Fastum gel","Joint and muscle pain, topical gel for sprains",Rx / OTC (gel)
+Ketorolac,NSAID,"Toradol, Ketorol","Short-term management of moderately severe pain, post-surgery",Rx
+Ketotifen,Antihistamine / mast cell stabiliser,"Zaditor, Zaditen","Allergic conjunctivitis, asthma prevention",Rx / OTC
+Labetalol,Alpha/beta blocker,"Trandate, Labesol","Hypertension in pregnancy, hypertensive emergencies",Rx
+Lacosamide,Anticonvulsant,"Vimpat, Lacoset",Partial-onset seizures,Rx
+Lactulose,Osmotic laxative,"Duphalac, Kristalose","Constipation, hepatic encephalopathy",OTC / Rx
+Lamivudine,Antiretroviral (NRTI),"Epivir, Zeffix",HIV and chronic hepatitis B,Rx
+Lamotrigine,Anticonvulsant,"Lamictal, Lamitor","Epilepsy, bipolar depression prevention",Rx
+Lansoprazole,Proton pump inhibitor,"Prevacid, Lanzol","Acid reflux, ulcers, H. pylori eradication",OTC / Rx
+Latanoprost,Prostaglandin analogue (eye drops),"Xalatan, Latoprost",Glaucoma and ocular hypertension,Rx
+Leflunomide,DMARD,"Arava, Lefno",Rheumatoid and psoriatic arthritis,Rx
+Lenalidomide,Immunomodulator,"Revlimid, Lenalid","Multiple myeloma, myelodysplastic syndromes",Rx (specialist)
+Letrozole,Aromatase inhibitor,"Femara, Letroz","Postmenopausal breast cancer, ovulation induction (off-label)",Rx
+Leuprolide,GnRH agonist,"Lupron, Eligard, Lupride","Prostate cancer, endometriosis, precocious puberty",Rx (specialist)
+Levetiracetam,Anticonvulsant,"Keppra, Levipil",Epilepsy (seizure control),Rx
+Levodopa + Carbidopa,Dopamine precursor,"Sinemet, Syndopa, Madopar (with benserazide)",Parkinson's disease,Rx
+Levofloxacin,Fluoroquinolone antibiotic,"Levaquin, Tavanic, Levoflox","Pneumonia, sinusitis, urinary infections, TB",Rx
+Levonorgestrel,Emergency contraceptive,"Plan B, Postinor, i-Pill",Emergency contraception after unprotected sex,OTC (most countries)
+Levonorgestrel intrauterine system,Hormonal IUD,"Mirena, Kyleena, Liletta","Long-term contraception, heavy periods, endometrial protection",Rx
+Levosalbutamol (Levalbuterol),Short-acting bronchodilator,"Xopenex, Levolin",Quick relief of asthma wheeze,Rx
+Levothyroxine,Thyroid hormone,"Synthroid, Eltroxin, Thyronorm",Underactive thyroid (hypothyroidism),Rx
+Lidocaine,Local anaesthetic,"Xylocaine, Lignocaine, Lidoderm","Local numbing for procedures, topical pain relief","Rx / OTC (patch, gel)"
+Linagliptin,DPP-4 inhibitor,"Tradjenta, Trajenta",Type 2 diabetes (safe in kidney disease),Rx
+Lincomycin,Lincosamide antibiotic,Lincocin,Serious infections in penicillin-allergic patients,Rx
+Linezolid,Oxazolidinone antibiotic,"Zyvox, Linospan","MRSA and VRE infections, pneumonia, resistant TB",Rx (specialist)
+Liothyronine,Thyroid hormone,"Cytomel, Tertroxin","Hypothyroidism, myxoedema coma",Rx
+Liraglutide,GLP-1 agonist,"Victoza, Saxenda","Type 2 diabetes, weight management",Rx
+Lisinopril,ACE inhibitor,"Zestril, Prinivil","High blood pressure, heart failure",Rx
+Lithium,Mood stabiliser,"Lithobid, Eskalith, Lithosun",Bipolar disorder,Rx
+Loperamide,Antidiarrhoeal,Imodium,Short-term control of diarrhoea,OTC / Rx
+Lopinavir + Ritonavir,Antiretroviral (protease inhibitor),"Kaletra, Aluvia",HIV infection,Rx
+Loratadine,Antihistamine,"Claritin, Lorfast","Hay fever, allergic rhinitis, hives",OTC
+Lorazepam,Benzodiazepine,"Ativan, Lorazep","Anxiety, status epilepticus, pre-operative sedation",Rx (controlled)
+Lornoxicam,NSAID,"Xefo, Lornit","Post-operative pain, arthritis",Rx
+Losartan,Angiotensin receptor blocker,"Cozaar, Losar","High blood pressure, kidney protection in diabetes",Rx
+Luliconazole,Antifungal (topical),"Luzu, Lulifin","Athlete's foot, ringworm, jock itch",Rx
+Lurasidone,Atypical antipsychotic,"Latuda, Lurasid","Schizophrenia, bipolar depression",Rx
+Magnesium oxide,Mineral supplement / antacid,"Mag-Ox, Magnesia","Magnesium deficiency, constipation, heartburn",OTC
+Magnesium sulfate,Anticonvulsant / electrolyte,"Epsom salt (oral), MgSO4 injection","Pre-eclampsia seizure prevention, hypomagnesaemia, constipation",Rx / OTC
+Mebendazole,Anthelmintic,"Vermox, Wormin","Pinworm, roundworm, whipworm, hookworm",OTC / Rx
+Mebeverine,Antispasmodic,"Colofac, Duspatalin",Irritable bowel syndrome cramps,Rx / OTC
+Medroxyprogesterone,Progestin,"Provera, Depo-Provera","Contraceptive injection, abnormal bleeding, endometriosis",Rx
+Mefloquine,Antimalarial,Lariam,Malaria prevention and treatment,Rx
+Melatonin,Hormone supplement,"Circadin, Melatonin","Insomnia, jet lag, sleep-phase disorders",OTC / Rx (varies)
+Meloxicam,NSAID,"Mobic, Melflam",Osteoarthritis and rheumatoid arthritis,Rx
+Memantine,NMDA antagonist,"Namenda, Ebixa, Admenta",Moderate to severe Alzheimer's disease,Rx
+Mercaptopurine,Antimetabolite,Purinethol,"Acute lymphoblastic leukaemia, Crohn's disease",Rx (specialist)
+Meropenem,Carbapenem,"Merrem, Meronem","Severe hospital infections, meningitis, sepsis",Rx (hospital use)
+Mesalazine (Mesalamine),Aminosalicylate,"Asacol, Pentasa, Lialda","Ulcerative colitis, Crohn's disease",Rx
+Metamizole (Dipyrone),Non-opioid analgesic,"Novalgin, Algocalmin",Severe pain and high fever (banned in some countries),Rx / OTC (varies)
+Metformin,Biguanide antidiabetic,"Glucophage, Glycomet",Type 2 diabetes,Rx
+Methadone,Opioid,"Dolophine, Methadose","Opioid dependence, severe pain",Rx (controlled)
+Methimazole (Thiamazole),Antithyroid,"Tapazole, Thyrozol",Overactive thyroid (hyperthyroidism),Rx
+Methocarbamol,Muscle relaxant,Robaxin,Acute musculoskeletal pain and spasm,Rx
+Methotrexate,DMARD / antimetabolite,"Trexall, Rheumatrex","Rheumatoid arthritis, psoriasis, certain cancers",Rx
+Methyl salicylate + Menthol,Topical counterirritant,"Bengay, Iodex, Volini, Tiger Balm","Muscle and joint aches, sprains",OTC
+Methyldopa,Centrally acting antihypertensive,"Aldomet, Alphadopa",High blood pressure in pregnancy,Rx
+Methylene blue,Antidote,ProvayBlue,Methaemoglobinaemia,Rx (hospital use)
+Methylergometrine,Ergot alkaloid,"Methergine, Mymethrin",Postpartum haemorrhage,Rx
+Methylphenidate,CNS stimulant,"Ritalin, Concerta, Addwize","ADHD, narcolepsy",Rx (controlled)
+Methylprednisolone,Corticosteroid,"Medrol, Solu-Medrol","Inflammatory and autoimmune flares, multiple sclerosis relapse",Rx
+Metoclopramide,Prokinetic / antiemetic,"Reglan, Perinorm","Nausea, vomiting, gastroparesis, migraine adjunct",Rx
+Metoprolol,Beta blocker,"Lopressor, Toprol-XL, Metolar","High blood pressure, angina, heart rhythm control",Rx
+Metronidazole,Nitroimidazole antibiotic,"Flagyl, Metrogyl","Amoebic dysentery, giardia, anaerobic and vaginal infections",Rx
+Metronidazole vaginal gel,Antibacterial (vaginal),"MetroGel Vaginal, Flagyl vaginal","Bacterial vaginosis, trichomoniasis",Rx
+Miconazole,Antifungal (azole),"Daktarin, Monistat","Oral thrush, vaginal and skin yeast infections",OTC / Rx
+Midazolam,Benzodiazepine,"Versed, Dormicum","Sedation, seizures, anaesthesia induction",Rx (controlled)
+Mifepristone,Antiprogestogen,"Mifeprex, Mifegest","Medical abortion (with misoprostol), Cushing's syndrome",Rx (restricted)
+Miltefosine,Antileishmanial,Impavido,Visceral and cutaneous leishmaniasis,Rx (specialist)
+Minocycline,Tetracycline antibiotic,"Minocin, Solodyn","Acne, respiratory and skin infections",Rx
+Minoxidil (topical),Hair growth stimulant,"Rogaine, Regaine, Tugain",Male and female pattern hair loss,OTC
+Mirabegron,Beta-3 agonist,"Myrbetriq, Betmiga",Overactive bladder,Rx
+Mirtazapine,Atypical antidepressant,"Remeron, Mirtaz",Depression with insomnia or poor appetite,Rx
+Misoprostol,Prostaglandin analogue,"Cytotec, Misoprost","NSAID ulcer prevention, labour induction, abortion (with mifepristone)",Rx
+MMR vaccine,Vaccine,"M-M-R II, Priorix","Measles, mumps and rubella prevention",Rx (immunisation programme)
+Modafinil,Wakefulness-promoting agent,"Provigil, Modalert","Narcolepsy, shift-work sleep disorder, sleep apnoea",Rx (controlled)
+Molnupiravir,Antiviral,"Lagevrio, Molulife",Early mild COVID-19 in high-risk adults,Rx
+Mometasone,Corticosteroid (nasal/topical),"Nasonex, Asmanex, Elocon","Allergic rhinitis, nasal polyps, eczema",Rx / OTC (nasal)
+Montelukast,Leukotriene antagonist,"Singulair, Montair","Asthma prevention, allergic rhinitis",Rx
+Morphine,Opioid analgesic,"MS Contin, Sevredol","Severe pain, palliative care",Rx (controlled)
+Moxifloxacin,Fluoroquinolone antibiotic,"Avelox, Moxif","Pneumonia, sinusitis, skin infections, eye drops",Rx
+Mupirocin,Topical antibiotic,"Bactroban, T-Bact",Impetigo and minor bacterial skin infections,Rx / OTC (some countries)
+Mycophenolate,Immunosuppressant,"CellCept, Myfortic","Organ transplant rejection prevention, lupus nephritis",Rx
+Nabumetone,NSAID,"Relafen, Relifex",Osteoarthritis and rheumatoid arthritis,Rx
+Nalbuphine,Opioid agonist-antagonist,Nubain,"Moderate to severe pain, labour pain",Rx (controlled)
+Naloxone,Opioid antagonist,"Narcan, Zimhi",Emergency reversal of opioid overdose,Rx / OTC (some countries)
+Naltrexone,Opioid antagonist,"Revia, Vivitrol",Opioid and alcohol dependence,Rx
+Naproxen,NSAID,"Aleve, Naprosyn","Arthritis pain, muscle pain, period cramps",OTC / Rx
+Nebivolol,Beta blocker,"Bystolic, Nebicard","High blood pressure, heart failure",Rx
+Neomycin,Aminoglycoside antibiotic,"Neosporin (combination), Neomycin","Bowel preparation, topical skin infections",Rx / OTC (topical)
+Neostigmine,Cholinesterase inhibitor,"Prostigmin, Bloxiverz","Myasthenia gravis, reversal of muscle relaxants",Rx
+Niacin (Nicotinic acid),Lipid-lowering vitamin,"Niaspan, Niacor",High cholesterol and triglycerides,Rx / OTC (supplement)
+Niacinamide (Vitamin B3),Vitamin,"Nicotinamide, Niacinamide","Pellagra, acne (topical), skin cancer prevention",OTC
+Nicorandil,Potassium channel opener,"Ikorel, Nicorandil",Chronic stable angina,Rx
+Nicotine replacement (patch / gum / lozenge),Smoking cessation aid,"Nicorette, NiQuitin, Nicotex","Quitting smoking, relieving cravings",OTC
+Nifedipine,Calcium channel blocker,"Adalat, Procardia","High blood pressure, angina, preterm labour",Rx
+Nirmatrelvir + Ritonavir,Antiviral,Paxlovid,Early treatment of COVID-19 in high-risk patients,Rx
+Nitazoxanide,Antiprotozoal,"Alinia, Nitazox",Cryptosporidium and giardia diarrhoea,Rx
+Nitrazepam,Benzodiazepine,"Mogadon, Nitrosun",Short-term insomnia,Rx (controlled)
+Nitrofurantoin,Urinary antibacterial,"Macrobid, Macrodantin",Uncomplicated urinary tract infection,Rx
+Nitrous oxide,Inhaled anaesthetic / analgesic,"Entonox, Laughing gas","Pain relief in labour and dentistry, anaesthesia adjunct",Rx (medical use)
+Nivolumab,Immune checkpoint inhibitor,Opdivo,"Melanoma, lung, kidney and other cancers",Rx (specialist)
+Noradrenaline (Norepinephrine),Vasopressor,"Levophed, Adrenor",Severe hypotension and septic shock,Rx (hospital use)
+Norethisterone,Progestin,"Primolut-N, Regestrone, Aygestin","Delay periods, heavy bleeding, endometriosis",Rx
+Norfloxacin,Fluoroquinolone antibiotic,"Noroxin, Norflox","Urinary tract infection, bacterial diarrhoea",Rx
+Nortriptyline,Tricyclic antidepressant,"Pamelor, Sensival","Depression, nerve pain, smoking cessation",Rx
+Nystatin,Antifungal (polyene),"Mycostatin, Nystan","Oral and intestinal thrush, skin candidiasis",Rx
+Octreotide,Somatostatin analogue,Sandostatin,"Acromegaly, carcinoid tumours, variceal bleeding",Rx (specialist)
+Ofloxacin,Fluoroquinolone antibiotic,"Floxin, Zenflox","Urinary, respiratory and genital infections, ear drops",Rx
+Olanzapine,Atypical antipsychotic,"Zyprexa, Oleanz","Schizophrenia, bipolar disorder",Rx
+Olmesartan,Angiotensin receptor blocker,"Benicar, Olmezest",High blood pressure,Rx
+Olopatadine,Antihistamine (eye drops),"Patanol, Pataday, Olopat",Allergic conjunctivitis,Rx / OTC
+Omalizumab,Monoclonal antibody (anti-IgE),Xolair,"Severe allergic asthma, chronic hives",Rx (specialist)
+Omega-3 fatty acids (Fish oil),Supplement,"Lovaza, Maxepa, Omacor","High triglycerides, heart health",OTC / Rx
+Omeprazole,Proton pump inhibitor,"Prilosec, Losec, Omez","Acid reflux, heartburn, stomach ulcers",OTC / Rx
+Ondansetron,Antiemetic,"Zofran, Emeset","Nausea and vomiting (chemotherapy, surgery, gastroenteritis)",Rx
+Oral Rehydration Salts (ORS),Rehydration therapy,"Pedialyte, Electral, Dioralyte","Replaces fluids and salts in diarrhoea, vomiting and dehydration",OTC
+Orlistat,Lipase inhibitor,"Xenical, Alli",Weight loss in obesity,Rx / OTC (low dose)
+Orphenadrine,Muscle relaxant,"Norflex, Norgesic",Muscle spasm and pain,Rx
+Oseltamivir,Antiviral,Tamiflu,Influenza treatment and prevention,Rx
+Oxaliplatin,Platinum chemotherapy,Eloxatin,Colorectal cancer,Rx (specialist)
+Oxcarbazepine,Anticonvulsant,"Trileptal, Oxetol","Partial seizures, trigeminal neuralgia",Rx
+Oxybutynin,Antimuscarinic,"Ditropan, Oxytrol, Cystran","Overactive bladder, bladder spasm",Rx
+Oxycodone,Opioid analgesic,"OxyContin, Percocet, Roxicodone",Moderate to severe pain,Rx (controlled)
+Oxymetazoline,Nasal decongestant,"Afrin, Nasivion, Otrivin",Short-term relief of blocked nose,OTC
+Oxytocin,Uterotonic hormone,"Pitocin, Syntocinon","Labour induction, postpartum haemorrhage",Rx (hospital use)
+Paclitaxel,Taxane chemotherapy,"Taxol, Abraxane","Breast, ovarian and lung cancers",Rx (specialist)
+Paliperidone,Atypical antipsychotic,"Invega, Paliperidone","Schizophrenia, schizoaffective disorder",Rx
+Pancreatin (Pancrelipase),Digestive enzyme,"Creon, Pancreaze, Zenpep","Pancreatic insufficiency, cystic fibrosis digestion",Rx
+Pantoprazole,Proton pump inhibitor,"Protonix, Pantoloc, Pan","GERD, gastritis, ulcers",Rx
+Paracetamol (Acetaminophen),Analgesic / antipyretic,"Tylenol, Panadol, Calpol, Crocin","Fever, headache, mild to moderate pain",OTC
+Parecoxib,COX-2 inhibitor (injectable),Dynastat,Short-term post-operative pain,Rx (hospital use)
+Paroxetine,SSRI antidepressant,"Paxil, Seroxat, Pexep","Depression, anxiety, panic disorder, PTSD",Rx
+Pembrolizumab,Immune checkpoint inhibitor,Keytruda,"Melanoma, lung and many other cancers",Rx (specialist)
+Penicillin V (Phenoxymethylpenicillin),Penicillin antibiotic,"Pen-Vee K, Veetids","Strep throat, tonsillitis, rheumatic fever prevention",Rx
+Pentazocine,Opioid agonist-antagonist,"Fortwin, Talwin",Moderate to severe pain,Rx (controlled)
+Pentoxifylline,Haemorheologic agent,"Trental, Pentoxil","Intermittent claudication, poor circulation",Rx
+Perindopril,ACE inhibitor,"Coversyl, Aceon","High blood pressure, stable coronary disease",Rx
+Permethrin,Antiparasitic (topical),"Elimite, Nix, Scabper",Scabies and head lice,OTC / Rx
+Pethidine (Meperidine),Opioid analgesic,Demerol,"Severe pain, labour analgesia",Rx (controlled)
+Phenazopyridine,Urinary analgesic,"Pyridium, Uristat",Burning pain from urinary tract infection (symptom relief),OTC / Rx
+Phenobarbital,Barbiturate anticonvulsant,"Luminal, Gardenal","Epilepsy, neonatal seizures",Rx (controlled)
+Phenytoin,Anticonvulsant,"Dilantin, Eptoin","Tonic-clonic seizures, status epilepticus",Rx
+Phytomenadione (Vitamin K1),Vitamin / antidote,"Konakion, Mephyton","Reverses warfarin, prevents newborn bleeding",Rx
+Pilocarpine,Cholinergic (eye drops / oral),"Salagen, Isopto Carpine","Glaucoma, dry mouth",Rx
+Pioglitazone,Thiazolidinedione,"Actos, Pioz",Type 2 diabetes (insulin sensitiser),Rx
+Piperacillin + Tazobactam,Broad-spectrum penicillin + inhibitor,"Zosyn, Tazocin, Pipzo","Severe hospital infections, pneumonia, abdominal infections",Rx (hospital use)
+Piroxicam,NSAID,"Feldene, Dolonex","Arthritis, musculoskeletal pain",Rx
+Pneumococcal vaccine,Vaccine,"Prevnar 13, Pneumovax 23, Synflorix","Pneumonia, meningitis and ear infection prevention",Rx
+Polio vaccine (OPV / IPV),Vaccine,"Sabin OPV, IPOL",Poliomyelitis prevention,Rx (immunisation programme)
+Polyethylene glycol (Macrogol),Osmotic laxative,"Miralax, Movicol, Peglec","Constipation, bowel preparation",OTC / Rx
+Polymyxin B,Polymyxin antibiotic,Aerosporin,"Resistant Pseudomonas and Gram-negative infections, topical use",Rx
+Posaconazole,Antifungal (azole),Noxafil,Prevention and treatment of invasive fungal infections,Rx (specialist)
+Potassium chloride,Electrolyte,"K-Dur, Slow-K, Kaylyte",Low potassium (hypokalaemia),Rx
+Potassium citrate,Urinary alkaliniser,"Urocit-K, Cital","Kidney stone prevention, mild metabolic acidosis",Rx / OTC
+Potassium iodide,Mineral / antithyroid,"SSKI, ThyroSafe, Iosat","Thyroid protection after radiation exposure, iodine supplementation",OTC / Rx
+Povidone-iodine,Antiseptic,Betadine,"Cleaning cuts, scrapes and minor wounds",OTC
+Pralidoxime,Cholinesterase reactivator,"Protopam, 2-PAM",Organophosphate pesticide poisoning (with atropine),Rx (hospital use)
+Pramipexole,Dopamine agonist,"Mirapex, Pramipex","Parkinson's disease, restless legs syndrome",Rx
+Prasugrel,Antiplatelet,Effient,Prevention of clots after stenting for heart attack,Rx
+Pravastatin,Statin,Pravachol,High cholesterol,Rx
+Praziquantel,Anthelmintic,"Biltricide, Distocide","Schistosomiasis, tapeworm, liver flukes",Rx
+Prazosin,Alpha blocker,"Minipress, Prazopress","High blood pressure, PTSD nightmares, urinary symptoms",Rx
+Prednisolone / Prednisone,Oral corticosteroid,"Deltasone, Wysolone","Severe allergy, asthma flares, autoimmune and inflammatory conditions",Rx
+Prednisolone acetate eye drops,Corticosteroid (eye),"Pred Forte, Omnipred","Eye inflammation, uveitis, post-surgery",Rx
+Pregabalin,Anticonvulsant / neuropathic pain,"Lyrica, Pregeb, Nexpro RT","Nerve pain, fibromyalgia, epilepsy, generalised anxiety",Rx (controlled in some countries)
+Primaquine,Antimalarial,"Primaquine, Malirid",Radical cure of vivax malaria,Rx
+Primidone,Anticonvulsant,Mysoline,"Epilepsy, essential tremor",Rx
+Probenecid,Uricosuric,Benemid,"Chronic gout, boosting penicillin levels",Rx
+Prochlorperazine,Antiemetic / antipsychotic,"Compazine, Stemetil","Severe nausea and vomiting, vertigo, migraine",Rx
+Progesterone,Progestogen,"Prometrium, Susten, Utrogestan","Luteal support, endometrial protection, preterm birth prevention",Rx
+Promethazine,Sedating antihistamine,Phenergan,"Allergy, nausea, motion sickness, sedation",Rx / OTC
+Propofol,General anaesthetic,Diprivan,"Induction and maintenance of anaesthesia, ICU sedation",Rx (hospital use)
+Propranolol,Beta blocker,"Inderal, Ciplar","High blood pressure, tremor, migraine prevention, performance anxiety",Rx
+Propylthiouracil,Antithyroid,PTU,"Hyperthyroidism, thyroid storm",Rx
+Protamine sulfate,Heparin antidote,Protamine,Reverses heparin overdose,Rx (hospital use)
+Pseudoephedrine,Decongestant,Sudafed,"Blocked nose due to cold, flu or sinus congestion",OTC (restricted in some countries)
+Psyllium husk (Ispaghula),Bulk-forming laxative,"Metamucil, Isabgol, Fybogel","Constipation, mild diarrhoea, cholesterol support",OTC
+Pyrantel pamoate,Anthelmintic,"Combantrin, Pin-X",Pinworm and roundworm,OTC
+Pyrazinamide,Anti-tuberculosis,PZA,Tuberculosis (first two months of therapy),Rx
+Pyridostigmine,Cholinesterase inhibitor,"Mestinon, Mytelase",Myasthenia gravis,Rx
+Pyridoxine (Vitamin B6),Vitamin,"Beesix, Pyridoxine","B6 deficiency, nausea in pregnancy (with doxylamine), isoniazid neuropathy prevention",OTC / Rx
+Pyrimethamine,Antiparasitic,Daraprim,"Toxoplasmosis, malaria (with sulfadoxine)",Rx
+Quetiapine,Atypical antipsychotic,"Seroquel, Qutipin","Schizophrenia, bipolar disorder, adjunct for depression",Rx
+Quinine,Antimalarial,"Qualaquin, Quinine sulfate",Severe or resistant malaria,Rx
+Rabeprazole,Proton pump inhibitor,"Aciphex, Razo, Pariet","GERD, peptic ulcer, Zollinger-Ellison syndrome",Rx
+Rabies vaccine,Vaccine,"Rabipur, Verorab, Abhayrab",Pre- and post-exposure rabies prevention,Rx
+Racecadotril,Antisecretory antidiarrhoeal,"Hidrasec, Redotil",Acute diarrhoea in children and adults,Rx / OTC
+Raloxifene,SERM,"Evista, Ralista","Osteoporosis, breast cancer risk reduction",Rx
+Ramipril,ACE inhibitor,"Altace, Cardace, Tritace","High blood pressure, heart protection, heart failure",Rx
+Ranolazine,Anti-anginal,"Ranexa, Ranozex",Chronic angina,Rx
+Rasagiline,MAO-B inhibitor,"Azilect, Rasilect",Parkinson's disease,Rx
+Remdesivir,Antiviral,Veklury,Severe COVID-19 in hospital,Rx (hospital use)
+Repaglinide,Meglitinide,"Prandin, Eurepa",Type 2 diabetes (mealtime),Rx
+Ribavirin,Antiviral,"Copegus, Rebetol","Hepatitis C (with other drugs), RSV",Rx
+Riboflavin (Vitamin B2),Vitamin,Riboflavin,"Riboflavin deficiency, migraine prevention",OTC
+Rifampicin (Rifampin),Antibiotic / anti-TB,"Rifadin, R-Cin","Tuberculosis, leprosy, meningococcal prophylaxis",Rx
+Rifaximin,Non-absorbed antibiotic,"Xifaxan, Normix","Traveller's diarrhoea, hepatic encephalopathy, IBS-D",Rx
+Riluzole,Neuroprotective,Rilutek,Amyotrophic lateral sclerosis (ALS),Rx (specialist)
+Ringer's lactate (Hartmann's solution),IV fluid,"Lactated Ringer's, Hartmann's","Fluid resuscitation, dehydration, surgery",Rx (hospital use)
+Risedronate,Bisphosphonate,"Actonel, Risofos","Osteoporosis, Paget's disease of bone",Rx
+Risperidone,Atypical antipsychotic,"Risperdal, Risdone","Schizophrenia, bipolar mania, irritability in autism",Rx
+Rituximab,Monoclonal antibody,"Rituxan, MabThera, Reditux","Lymphoma, leukaemia, rheumatoid arthritis, vasculitis",Rx (specialist)
+Rivaroxaban,Anticoagulant (DOAC),Xarelto,"Atrial fibrillation stroke prevention, DVT and PE treatment",Rx
+Rivastigmine,Cholinesterase inhibitor,"Exelon, Rivamer",Alzheimer's and Parkinson's dementia,Rx
+Rizatriptan,Triptan,"Maxalt, Rizora",Acute migraine,Rx
+Rocuronium,Muscle relaxant,"Zemuron, Esmeron",Muscle relaxation during surgery and intubation,Rx (hospital use)
+Roflumilast,PDE4 inhibitor,"Daliresp, Daxas",Severe COPD with frequent flare-ups,Rx
+Ropinirole,Dopamine agonist,"Requip, Ropark","Parkinson's disease, restless legs syndrome",Rx
+Ropivacaine,Local anaesthetic,Naropin,"Epidural, nerve block, post-operative pain",Rx (hospital use)
+Rosuvastatin,Statin,"Crestor, Rosuvas",High cholesterol,Rx
+Roxithromycin,Macrolide antibiotic,"Rulide, Roxid","Respiratory, ENT and skin infections",Rx
+Sacubitril + Valsartan,ARNI,"Entresto, Vymada",Chronic heart failure,Rx
+Salbutamol (Albuterol),Short-acting bronchodilator,"Ventolin, ProAir, Asthalin",Quick relief of asthma and COPD wheeze,Rx
+Salicylic acid,Keratolytic,"Compound W, Salicylix SF","Acne, warts, corns, dandruff, psoriasis scaling",OTC
+Salmeterol,Long-acting beta agonist,Serevent,Maintenance treatment of asthma and COPD,Rx
+Saxagliptin,DPP-4 inhibitor,Onglyza,Type 2 diabetes,Rx
+Secnidazole,Nitroimidazole antimicrobial,"Solosec, Secnil","Bacterial vaginosis, giardiasis, amoebiasis",Rx
+Selegiline,MAO-B inhibitor,"Eldepryl, Selgin",Parkinson's disease,Rx
+Selenium sulfide,Antifungal shampoo,"Selsun, Selsun Blue","Dandruff, seborrhoeic dermatitis, tinea versicolor",OTC
+Semaglutide,GLP-1 agonist,"Ozempic, Wegovy, Rybelsus","Type 2 diabetes, weight management, heart protection",Rx
+Senna,Stimulant laxative,"Senokot, Sennalax",Constipation,OTC
+Sertaconazole,Antifungal (topical),"Ertaczo, Onabet","Athlete's foot, tinea infections",Rx
+Sertraline,SSRI antidepressant,"Zoloft, Serta","Depression, anxiety, OCD, PTSD",Rx
+Sevoflurane,Inhaled anaesthetic,"Ultane, Sevorane",Induction and maintenance of general anaesthesia,Rx (hospital use)
+Sildenafil,PDE5 inhibitor,"Viagra, Revatio, Suhagra","Erectile dysfunction, pulmonary arterial hypertension",Rx
+Silodosin,Alpha blocker,"Rapaflo, Silofast",Enlarged prostate symptoms,Rx
+Simethicone,Anti-foaming agent,"Gas-X, Mylicon, Digeplex","Gas, bloating, infant colic",OTC
+Simvastatin,Statin,"Zocor, Simlup","High cholesterol, cardiovascular risk reduction",Rx
+Sirolimus,Immunosuppressant,Rapamune,Kidney transplant rejection prevention,Rx
+Sitagliptin,DPP-4 inhibitor,"Januvia, Zita",Type 2 diabetes,Rx
+Sodium bicarbonate,Antacid / alkaliniser,"Baking soda, Bicarb","Heartburn, metabolic acidosis, urinary alkalinisation",OTC / Rx
+Sodium chloride 0.9% (Normal saline),IV fluid,"Normal saline, NS","Dehydration, wound irrigation, diluent for drugs",Rx (hospital use)
+Sodium picosulfate,Stimulant laxative,"Picolax, Cremaffin Plus","Bowel cleansing before colonoscopy, constipation",Rx / OTC
+Sofosbuvir,Antiviral (hepatitis C),"Sovaldi, Epclusa, Harvoni",Chronic hepatitis C cure,Rx
+Solifenacin,Antimuscarinic,"Vesicare, Soliten",Overactive bladder,Rx
+Somatropin,Growth hormone,"Genotropin, Norditropin","Growth hormone deficiency, Turner syndrome",Rx (specialist)
+Sotalol,Antiarrhythmic / beta blocker,"Betapace, Sotalex","Ventricular arrhythmias, atrial fibrillation",Rx
+Spironolactone,Potassium-sparing diuretic,"Aldactone, Aldactazide","Heart failure, resistant hypertension, hormonal acne, hyperaldosteronism",Rx
+Streptomycin,Aminoglycoside antibiotic,Streptomycin,"Tuberculosis, plague, tularaemia",Rx (specialist)
+Succinylcholine (Suxamethonium),Muscle relaxant,"Anectine, Quelicin",Rapid muscle relaxation for intubation,Rx (hospital use)
+Sucralfate,Mucosal protectant,"Carafate, Sucrafil","Duodenal ulcers, stress ulcer prevention",Rx
+Sugammadex,Reversal agent,Bridion,Reversal of rocuronium and vecuronium,Rx (hospital use)
+Sulfadiazine,Sulfonamide antibiotic,Sulfadiazine,"Toxoplasmosis, urinary infections, burns (silver form)",Rx
+Sulfadoxine + Pyrimethamine,Antimalarial,"Fansidar, SP","Malaria prevention in pregnancy, treatment (with artesunate)",Rx
+Sulfasalazine,DMARD,"Azulfidine, Salazopyrin","Rheumatoid arthritis, ulcerative colitis",Rx
+Sulindac,NSAID,Clinoril,"Arthritis, ankylosing spondylitis, gout",Rx
+Sumatriptan,Triptan,"Imitrex, Suminat",Acute migraine attacks,Rx / OTC (some countries)
+Tacrolimus,Immunosuppressant,"Prograf, Protopic (topical), Tacrograf","Organ transplant rejection prevention, eczema (topical)",Rx
+Tadalafil,PDE5 inhibitor,"Cialis, Adcirca, Tadacip","Erectile dysfunction, enlarged prostate, pulmonary hypertension",Rx
+Tamoxifen,Hormonal therapy,"Nolvadex, Tamoxifen",Hormone-receptor-positive breast cancer,Rx
+Tamsulosin,Alpha blocker,"Flomax, Urimax, Veltam","Enlarged prostate symptoms, kidney stone passage",Rx
+Tapentadol,Opioid analgesic,"Nucynta, Palexia",Moderate to severe acute and chronic pain,Rx (controlled)
+Teicoplanin,Glycopeptide antibiotic,Targocid,Serious Gram-positive infections including MRSA,Rx (hospital use)
+Telmisartan,Angiotensin receptor blocker,"Micardis, Telma","High blood pressure, cardiovascular risk reduction",Rx
+Tenecteplase,Thrombolytic,"TNKase, Elaxim",Acute heart attack,Rx (hospital use)
+Tenofovir,Antiretroviral / antiviral,"Viread, Vemlidy",HIV and chronic hepatitis B,Rx
+Terbinafine,Antifungal,"Lamisil, Terbicip",Nail and skin fungal infections,Rx / OTC (cream)
+Terbutaline,Short-acting bronchodilator,"Bricanyl, Brethine","Asthma, COPD, delaying preterm labour (limited)",Rx
+Teriparatide,Parathyroid hormone analogue,"Forteo, Teriparatide",Severe osteoporosis,Rx (specialist)
+Testosterone,Androgen,"Androderm, Sustanon, Testogel","Low testosterone (hypogonadism), delayed puberty",Rx (controlled)
+Tetanus toxoid,Vaccine,"TT, Td vaccine",Tetanus prevention after injury and in pregnancy,Rx (immunisation programme)
+Tetracycline,Tetracycline antibiotic,"Sumycin, Achromycin","Acne, cholera, respiratory and eye infections",Rx
+Theophylline,Methylxanthine bronchodilator,"Theo-24, Deriphyllin, Uniphyl",Asthma and COPD add-on therapy,Rx
+Thiamine (Vitamin B1),Vitamin,"Benerva, Betaxin","Beriberi, Wernicke's encephalopathy, alcohol-related deficiency",OTC / Rx
+Thiocolchicoside,Muscle relaxant,"Myoril, Muscoril, Coltrax",Muscle spasm and stiffness,Rx
+Thiopental,General anaesthetic,Pentothal,"Induction of anaesthesia, status epilepticus",Rx (hospital use)
+Ticagrelor,Antiplatelet,"Brilinta, Brilinta","Acute coronary syndrome, stroke prevention",Rx
+Tigecycline,Glycylcycline antibiotic,Tygacil,Complicated skin and abdominal infections,Rx (hospital use)
+Timolol,Beta blocker (eye drops),"Timoptic, Betimol","Glaucoma, raised eye pressure",Rx
+Tinidazole,Nitroimidazole antimicrobial,"Tindamax, Fasigyn","Giardiasis, amoebiasis, bacterial vaginosis, trichomoniasis",Rx
+Tiotropium,Long-acting anticholinergic,"Spiriva, Tiova",Maintenance treatment of COPD and asthma,Rx
+Tirzepatide,GIP/GLP-1 agonist,"Mounjaro, Zepbound","Type 2 diabetes, weight management",Rx
+Tizanidine,Muscle relaxant,"Zanaflex, Sirdalud","Spasticity, muscle spasm",Rx
+Tobramycin,Aminoglycoside antibiotic,"Tobrex, TOBI","Pseudomonas infections, cystic fibrosis, eye infections",Rx
+Tofacitinib,JAK inhibitor,Xeljanz,"Rheumatoid arthritis, ulcerative colitis",Rx (specialist)
+Tolnaftate,Antifungal (topical),"Tinactin, Lamisil AF","Athlete's foot, jock itch, ringworm",OTC
+Tolterodine,Antimuscarinic,"Detrol, Tolter",Overactive bladder,Rx
+Topiramate,Anticonvulsant,"Topamax, Topamac","Epilepsy, migraine prevention",Rx
+Torsemide,Loop diuretic,"Demadex, Dytor","Oedema in heart failure, kidney disease",Rx
+Tramadol,Opioid analgesic,"Ultram, Tramal",Moderate to severe pain,Rx (controlled)
+Tranexamic acid,Antifibrinolytic,"Cyklokapron, Lysteda","Heavy menstrual bleeding, bleeding control",Rx
+Trastuzumab,Monoclonal antibody,"Herceptin, Hertraz",HER2-positive breast and stomach cancer,Rx (specialist)
+Trazodone,Antidepressant,"Desyrel, Trazorel","Depression, insomnia, anxiety",Rx
+Tretinoin,Topical retinoid,"Retin-A, Renova, Retino-A","Acne, photo-ageing, fine wrinkles",Rx
+Triamcinolone,Corticosteroid,"Kenalog, Aristocort, Nasacort","Skin inflammation, joint injections, allergic rhinitis (nasal)",Rx / OTC (nasal)
+Trihexyphenidyl,Anticholinergic,"Artane, Pacitane","Parkinsonism, drug-induced stiffness and tremor",Rx
+Trimetazidine,Anti-anginal,"Vastarel, Trimetaz",Angina prevention,Rx
+Trimethoprim,Antibiotic,"Proloprim, Monotrim",Uncomplicated urinary tract infection,Rx
+Tropicamide,Mydriatic (eye drops),"Mydriacyl, Tropicacyl",Dilates pupil for eye examination,Rx
+Typhoid conjugate vaccine,Vaccine,"Typbar-TCV, Typhim Vi",Typhoid fever prevention,Rx
+Ulipristal,Emergency contraceptive,"ellaOne, Ulipristal",Emergency contraception up to 120 hours,Rx / OTC (some countries)
+Urea cream,Moisturiser / keratolytic,"Eucerin, Carmol, Ureaplus","Dry, cracked skin, calluses, ichthyosis",OTC
+Ursodeoxycholic acid,Bile acid,"Actigall, Urso, Udiliv","Gallstones, primary biliary cholangitis",Rx
+Valacyclovir,Antiviral,"Valtrex, Valcivir","Herpes simplex, genital herpes, shingles",Rx
+Valproate (Valproic acid),Anticonvulsant / mood stabiliser,"Depakote, Epilim, Valparin","Epilepsy, bipolar disorder, migraine prevention",Rx
+Valsartan,Angiotensin receptor blocker,"Diovan, Valent","High blood pressure, heart failure",Rx
+Vancomycin,Glycopeptide antibiotic,"Vancocin, Vancomycin","MRSA infections, C. difficile colitis (oral)",Rx (hospital use)
+Vardenafil,PDE5 inhibitor,"Levitra, Staxyn",Erectile dysfunction,Rx
+Varenicline,Smoking cessation aid,"Chantix, Champix",Quitting smoking,Rx
+Vecuronium,Muscle relaxant,Norcuron,Muscle relaxation during surgery,Rx (hospital use)
+Venlafaxine,SNRI antidepressant,"Effexor, Venlor","Depression, generalised anxiety, social anxiety",Rx
+Verapamil,Calcium channel blocker,"Calan, Isoptin","Angina, supraventricular tachycardia, hypertension",Rx
+Vildagliptin,DPP-4 inhibitor,"Galvus, Jalra",Type 2 diabetes,Rx
+Vincristine,Vinca alkaloid,"Oncovin, Marqibo","Leukaemia, lymphoma, childhood tumours",Rx (specialist)
+Vitamin A (Retinol),Vitamin,"Aquasol A, Arovit","Vitamin A deficiency, night blindness, measles treatment",OTC / Rx
+Vitamin B12 (Cobalamin),Vitamin,"Neurobion, Methycobal","B12 deficiency, nerve health, anaemia",OTC / Rx
+Vitamin C (Ascorbic acid),Vitamin,"Redoxon, Limcee","Vitamin C supplementation, scurvy prevention",OTC
+Vitamin D3 (Cholecalciferol),Vitamin,"D-Rise, Uprise-D3, Ddrops","Vitamin D deficiency, bone health",OTC / Rx (high dose)
+Vitamin E (Tocopherol),Vitamin,"Evion, Aquasol E","Vitamin E deficiency, antioxidant supplementation",OTC
+Voriconazole,Antifungal (azole),"Vfend, Voritek",Invasive aspergillosis and candidiasis,Rx (hospital use)
+Vortioxetine,Multimodal antidepressant,"Trintellix, Brintellix",Major depression,Rx
+Warfarin,Anticoagulant,"Coumadin, Jantoven",Prevents and treats blood clots,Rx
+Zanamivir,Antiviral,Relenza,Influenza treatment and prevention,Rx
+Zidovudine,Antiretroviral (NRTI),"Retrovir, AZT","HIV infection, prevention of mother-to-child transmission",Rx
+Zinc,Mineral supplement,"Zinc sulfate, Zincovit","Zinc deficiency, shortens childhood diarrhoea",OTC
+Zinc oxide,Skin protectant,"Desitin, Sudocrem, Drapolene","Nappy rash, minor skin irritation",OTC
+Ziprasidone,Atypical antipsychotic,"Geodon, Zipsydon","Schizophrenia, bipolar mania",Rx
+Zoledronic acid,Bisphosphonate (IV),"Zometa, Reclast","Osteoporosis, bone metastases, high blood calcium",Rx (hospital use)
+Zolmitriptan,Triptan,"Zomig, Zolmist",Acute migraine and cluster headache,Rx
+Zolpidem,Sedative-hypnotic,"Ambien, Stilnoct, Zolfresh",Short-term insomnia,Rx (controlled)
+Zonisamide,Anticonvulsant,Zonegran,Partial seizures,Rx
+Zopiclone / Eszopiclone,Sedative-hypnotic,"Imovane, Lunesta",Short-term insomnia,Rx (controlled)
+
