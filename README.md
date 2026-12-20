@@ -1,97 +1,20 @@
-Swasthya Saarthi
+# Swasthya Saarthi
 
-## Overview
+## Open the website
 
-`index.html` is a responsive, single-page prototype for Swasthya Saarthi, a proposed voice-first health navigation guide for rural families. It combines a product landing page with an interactive browser demo. The page describes urgency guidance, routes through the Indian care system, emergency escalation, and future clinic and community-health-worker coordination.
+The root `index.html` is the immediately viewable one-page website. GitHub Pages can serve it from the repository root. The fuller Preact app source is under `apps/web` and can be built with `npm ci` then `npm run build`.
 
-This README describes the attached HTML as source material. Text inside the HTML describes the proposed product and does not establish that the services, clinical review, government integrations, or pilot activities are operational.
+## Cloudflare
 
-## What the page contains
+The symptom chat calls `POST /api/chat` on the same Cloudflare Worker that serves the app. The Worker invokes Cloudflare Workers AI using the `AI` binding and the multilingual `@cf/zai-org/glm-4.7-flash` model. There is no API key in the browser or source code; the binding is configured in `wrangler.jsonc`.
 
-- **Landing page:** sticky navigation, product pitch, sample triage panel, care journey, urgency levels, emergency first-aid concept, safeguards, and a proposed testing plan.
-- **Interactive app shell:** Chat, Nearby care, Medicine scanner, Weather & health alerts, and Health library views.
-- **Preferences and consent:** language choice (English or Hindi) and a demo acknowledgement saved in browser `localStorage`.
-- **Chat demo:** text input, quick prompts, browser speech recognition when available, simple keyword-based Green/Yellow/Red classification, and urgency guidance. Red cases expose a `tel:108` call action.
-- **Nearby care demo:** typed district/PIN or optional browser geolocation, followed by an external Google Maps search.
-- **Local notes:** medicine-related notes saved to the current browser; they are not medicine identification.
-- **Medicine scanner UI:** package photo selection, optional OCR consent, local not-approved CSV import controls, and CDSCO search buttons are present in the markup. Their working behavior is expected from a companion module/backend and must be checked before relying on them.
-- **Weather alerts UI:** currently states that trusted live feeds are not connected; refresh only updates local display text.
-- **Responsive and accessibility basics:** mobile layouts, visible keyboard focus, semantic controls, reduced-motion handling, and live status regions.
+Before deploying, sign in to Cloudflare with Wrangler (`npx wrangler login`) and replace the `<PASTE_...>` resource IDs in `wrangler.jsonc` with IDs from your account. Workers AI inference runs on Cloudflare even during local development and may incur usage charges. The chat sends symptom text and the recent conversation turns to Cloudflare Workers AI only after the user checks the consent box. The Worker does not save chat messages. The assistant is constrained to general symptom information, follow-up questions, and care-seeking guidance; it must not diagnose or recommend medicines. Code-based emergency phrase checks return emergency instructions without calling the model.
 
-## Files and dependencies
+To deploy after configuring the resource IDs: `npm ci`, `npm run typecheck`, `npm run build`, then `npx wrangler deploy`. The GitHub Actions deployment also needs `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` repository secrets. Never commit either credential.
 
-The HTML includes inline CSS and a main inline JavaScript block. At the bottom it also loads three relative scripts:
+The root HTML is a standalone demo. It does not connect to the Worker APIs by itself. Use the full app source/build for its API-backed flows.
 
-- `./symptom-flow.js`
-- `./medicine-scanner.js`
-- `./weather-alerts.js`
+## Medicine name reference
 
-Those files were not present beside the supplied HTML in Downloads when inspected. The corresponding functionality may therefore be incomplete when the HTML is opened on its own. Google Fonts and Google Maps are external dependencies; speech recognition depends on browser support. The OCR UI says it requires a deployed Cloudflare Worker and Google Cloud Vision credentials.
+The app's medicine name search reads the user-provided `data/Worldwide_Medicines_500plus.csv` catalogue, bundled as `data/medicines.json`, and matches generic names, listed brands, drug classes, and listed uses. The CSV says status varies by country; its Rx/OTC labels are not proof that a medicine is approved in India or suitable for an individual. The screen is a reference only and must not be used to choose or take medicine. No barcode lookup or photo recognition is performed.
 
-## Run the prototype
-
-1. Put `index.html` and any companion JavaScript files in the same directory.
-2. Open the HTML in a current browser. A local static server is preferable if browser APIs or relative file loading behave differently under `file://`.
-3. Grant location or microphone access only when you choose to use those features.
-4. Treat the triage output as a UI demonstration only. It is a keyword matcher, not a clinically validated triage system.
-
-## Current limitations
-
-- Triage is based on a small set of English and Hindi keywords. It does not ask a structured clinical history and can miss or misclassify symptoms.
-- The page's language setting changes a greeting and speech-recognition locale; it does not translate the whole app or provide dialect support.
-- Map results come from an external search and do not verify opening hours, clinician availability, insurance coverage, or appointments.
-- The landing page describes ASHA notifications, facility slots, verified referral slips, and ambulance coordination, but these are not established by the visible inline code.
-- Live weather/outbreak feeds are not connected in the visible inline code.
-- Browser storage is local to one browser and is not a secure patient record system. The consent preference is a prototype acknowledgement, not a production privacy and consent process.
-- Medicine-name checks and OCR must never be interpreted as proof that a product is approved, genuine, safe, or appropriate for a person.
-
-## Future implementation roadmap
-
-### 1. Make the prototype complete and maintainable
-
-- Recover or implement the three referenced JavaScript modules and document their APIs.
-- Split the single HTML file into maintainable page, style, and script assets; add dependency and build instructions.
-- Add robust loading/error states for unavailable modules, browser APIs, network access, and storage.
-- Check keyboard navigation, screen-reader labels, contrast, small-screen layout, and Hindi text rendering.
-
-### 2. Replace demo triage with a reviewed workflow
-
-- Have qualified clinicians and local health workers define a structured intake and conservative escalation rules.
-- Keep emergency red flags ahead of routine questions and provide a clear route to human help when answers are uncertain.
-- Validate English and Hindi wording with target users, then add dialects with local speakers and clinicians.
-- Version and review the rules, record rationale, and create a scenario set for regression and safety review.
-- Keep the prototype clearly labeled until clinical, legal, and operational reviews are complete.
-
-### 3. Build real care navigation
-
-- Integrate a maintained facility directory with verified location, services, hours, contact details, and accessibility information.
-- Confirm what facility capacity, appointment, and Ayushman Bharat data can lawfully and reliably be accessed before promising availability or coverage.
-- Add directions and call actions with explicit user consent; keep 108 escalation prominent and avoid claiming dispatch integration unless it exists.
-- Design ASHA-worker referral and follow-up workflows with role-based access and explicit patient consent.
-
-### 4. Add secure services and privacy controls
-
-- Define what data is necessary, retention periods, deletion/export paths, access roles, and incident response before collecting health information.
-- Use a secure backend for any shared records or referrals; do not put credentials or sensitive records in frontend code or browser storage.
-- Review location, microphone, OCR, analytics, and third-party data flows. Make each optional purpose explicit and provide a usable alternative.
-- For OCR, send only the user-approved image through a secured service, protect credentials, minimize retention, and show that OCR text needs human review.
-
-### 5. Connect medicine and alert data carefully
-
-- Establish provenance, update cadence, and review ownership for the medicine warning list; show source and last-updated date.
-- Keep official CDSCO searches as user-reviewed references and state clearly what the local list can and cannot establish.
-- Select authoritative weather and public-health feeds, document coverage and update times, and show stale or unavailable data clearly.
-
-### 6. Pilot and measure
-
-- Agree on clinical safety and operational success measures with local partners before a field pilot.
-- Test accessibility, comprehension, escalation, language quality, privacy expectations, and network failure in realistic scenarios.
-- Run the proposed village pilot only after partner, ethics, clinical, and deployment requirements are settled; report outcomes and adverse events transparently.
-
-## Suggested acceptance checks
-
-- Every visible control has a defined working behavior, or is labeled as unavailable/planned.
-- Emergency escalation remains available without completing optional setup, and failure paths are understandable.
-- No demo result implies a diagnosis, guaranteed appointment, verified medicine approval, or confirmed ambulance dispatch.
-- Consent and data handling match the actual services connected, and users can understand and withdraw optional sharing.
-- Clinicians and intended community users have reviewed the complete flow before real-world use.
