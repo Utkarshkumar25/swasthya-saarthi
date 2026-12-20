@@ -1,0 +1,13 @@
+{
+  "grid_degrees": 0.1,
+  "cache_minutes": 60,
+  "stale_keep_hours": 24,
+  "top_n": 5,
+  "outbreak_window_days": 28,
+  "outbreak_stale_days": 30,
+  "flood_daily_mm": 115,
+  "forecast_days": 7,
+  "past_days": 14,
+  "india_bounds": { "min_lat": 6.0, "max_lat": 38.0, "min_lon": 67.5, "max_lon": 98.0 },
+  "_note": "Global knobs. Per-rule thresholds live in the weather_rules table (D1) so they can be edited without a release. All values are SAMPLE placeholders until an epidemiologist reviews them."
+}

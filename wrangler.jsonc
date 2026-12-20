@@ -1,0 +1,20 @@
+{
+  "name": "swasthya-saathi",
+  "main": "apps/api/src/index.ts",
+  "compatibility_date": "2025-12-01",
+  "assets": {
+    "directory": "apps/web/dist",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*"]
+  },
+  // Replace every <PASTE_...> value with the ID shown in the Cloudflare dashboard (see README step 4).
+  "d1_databases": [
+    { "binding": "DB", "database_name": "swasthya-db", "database_id": "<PASTE_D1_ID>", "migrations_dir": "migrations" }
+  ],
+  "r2_buckets": [
+    { "binding": "PRIVATE", "bucket_name": "swasthya-private" },
+    { "binding": "TILES", "bucket_name": "swasthya-tiles" }
+  ],
+  "kv_namespaces": [{ "binding": "CACHE", "id": "<PASTE_KV_ID>" }]
+  // Added in later phases: "ai", "vectorize", "triggers" (cron) and "vars" for model IDs.
+}

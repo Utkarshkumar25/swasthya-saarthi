@@ -1,0 +1,8 @@
+node_modules
+dist
+.wrangler
+.dev.vars
+.env
+data/private/*
+!data/private/.gitkeep
+data/*.pmtiles

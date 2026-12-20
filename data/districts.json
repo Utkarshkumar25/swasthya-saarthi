@@ -1,0 +1,4 @@
+{
+ "note": "EMPTY on purpose. Build from an official district GeoJSON with: node scripts/build-districts.mjs your.geojson . Each item: {state, district, lat, lon}.",
+ "items": []
+}

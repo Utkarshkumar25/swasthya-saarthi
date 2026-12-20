@@ -1,0 +1,257 @@
+{
+ "note": "APPROXIMATE state-level centre points, used only when GPS is denied and no district list exists. Replace with official data.",
+ "items": [
+  {
+   "code": "AP",
+   "name_en": "Andhra Pradesh",
+   "name_hi": "आंध्र प्रदेश",
+   "lat": 15.9,
+   "lon": 79.7
+  },
+  {
+   "code": "AR",
+   "name_en": "Arunachal Pradesh",
+   "name_hi": "अरुणाचल प्रदेश",
+   "lat": 28.2,
+   "lon": 94.7
+  },
+  {
+   "code": "AS",
+   "name_en": "Assam",
+   "name_hi": "असम",
+   "lat": 26.2,
+   "lon": 92.9
+  },
+  {
+   "code": "BR",
+   "name_en": "Bihar",
+   "name_hi": "बिहार",
+   "lat": 25.1,
+   "lon": 85.3
+  },
+  {
+   "code": "CG",
+   "name_en": "Chhattisgarh",
+   "name_hi": "छत्तीसगढ़",
+   "lat": 21.3,
+   "lon": 81.9
+  },
+  {
+   "code": "GA",
+   "name_en": "Goa",
+   "name_hi": "गोवा",
+   "lat": 15.3,
+   "lon": 74.1
+  },
+  {
+   "code": "GJ",
+   "name_en": "Gujarat",
+   "name_hi": "गुजरात",
+   "lat": 22.3,
+   "lon": 71.2
+  },
+  {
+   "code": "HR",
+   "name_en": "Haryana",
+   "name_hi": "हरियाणा",
+   "lat": 29.1,
+   "lon": 76.1
+  },
+  {
+   "code": "HP",
+   "name_en": "Himachal Pradesh",
+   "name_hi": "हिमाचल प्रदेश",
+   "lat": 31.9,
+   "lon": 77.2
+  },
+  {
+   "code": "JH",
+   "name_en": "Jharkhand",
+   "name_hi": "झारखंड",
+   "lat": 23.6,
+   "lon": 85.3
+  },
+  {
+   "code": "KA",
+   "name_en": "Karnataka",
+   "name_hi": "कर्नाटक",
+   "lat": 15.3,
+   "lon": 75.7
+  },
+  {
+   "code": "KL",
+   "name_en": "Kerala",
+   "name_hi": "केरल",
+   "lat": 10.5,
+   "lon": 76.3
+  },
+  {
+   "code": "MP",
+   "name_en": "Madhya Pradesh",
+   "name_hi": "मध्य प्रदेश",
+   "lat": 23.5,
+   "lon": 78.3
+  },
+  {
+   "code": "MH",
+   "name_en": "Maharashtra",
+   "name_hi": "महाराष्ट्र",
+   "lat": 19.5,
+   "lon": 76.0
+  },
+  {
+   "code": "MN",
+   "name_en": "Manipur",
+   "name_hi": "मणिपुर",
+   "lat": 24.7,
+   "lon": 93.9
+  },
+  {
+   "code": "ML",
+   "name_en": "Meghalaya",
+   "name_hi": "मेघालय",
+   "lat": 25.5,
+   "lon": 91.4
+  },
+  {
+   "code": "MZ",
+   "name_en": "Mizoram",
+   "name_hi": "मिज़ोरम",
+   "lat": 23.2,
+   "lon": 92.8
+  },
+  {
+   "code": "NL",
+   "name_en": "Nagaland",
+   "name_hi": "नागालैंड",
+   "lat": 26.1,
+   "lon": 94.5
+  },
+  {
+   "code": "OD",
+   "name_en": "Odisha",
+   "name_hi": "ओडिशा",
+   "lat": 20.5,
+   "lon": 84.4
+  },
+  {
+   "code": "PB",
+   "name_en": "Punjab",
+   "name_hi": "पंजाब",
+   "lat": 30.9,
+   "lon": 75.4
+  },
+  {
+   "code": "RJ",
+   "name_en": "Rajasthan",
+   "name_hi": "राजस्थान",
+   "lat": 26.6,
+   "lon": 73.8
+  },
+  {
+   "code": "SK",
+   "name_en": "Sikkim",
+   "name_hi": "सिक्किम",
+   "lat": 27.6,
+   "lon": 88.5
+  },
+  {
+   "code": "TN",
+   "name_en": "Tamil Nadu",
+   "name_hi": "तमिलनाडु",
+   "lat": 11.1,
+   "lon": 78.4
+  },
+  {
+   "code": "TS",
+   "name_en": "Telangana",
+   "name_hi": "तेलंगाना",
+   "lat": 17.9,
+   "lon": 79.6
+  },
+  {
+   "code": "TR",
+   "name_en": "Tripura",
+   "name_hi": "त्रिपुरा",
+   "lat": 23.8,
+   "lon": 91.7
+  },
+  {
+   "code": "UP",
+   "name_en": "Uttar Pradesh",
+   "name_hi": "उत्तर प्रदेश",
+   "lat": 26.8,
+   "lon": 80.9
+  },
+  {
+   "code": "UK",
+   "name_en": "Uttarakhand",
+   "name_hi": "उत्तराखंड",
+   "lat": 30.1,
+   "lon": 79.2
+  },
+  {
+   "code": "WB",
+   "name_en": "West Bengal",
+   "name_hi": "पश्चिम बंगाल",
+   "lat": 23.0,
+   "lon": 87.9
+  },
+  {
+   "code": "AN",
+   "name_en": "Andaman and Nicobar Islands",
+   "name_hi": "अंडमान और निकोबार द्वीप समूह",
+   "lat": 11.7,
+   "lon": 92.7
+  },
+  {
+   "code": "CH",
+   "name_en": "Chandigarh",
+   "name_hi": "चंडीगढ़",
+   "lat": 30.73,
+   "lon": 76.78
+  },
+  {
+   "code": "DN",
+   "name_en": "Dadra and Nagar Haveli and Daman and Diu",
+   "name_hi": "दादरा नगर हवेली और दमन दीव",
+   "lat": 20.4,
+   "lon": 72.9
+  },
+  {
+   "code": "DL",
+   "name_en": "Delhi",
+   "name_hi": "दिल्ली",
+   "lat": 28.6,
+   "lon": 77.2
+  },
+  {
+   "code": "JK",
+   "name_en": "Jammu and Kashmir",
+   "name_hi": "जम्मू और कश्मीर",
+   "lat": 33.8,
+   "lon": 76.6
+  },
+  {
+   "code": "LA",
+   "name_en": "Ladakh",
+   "name_hi": "लद्दाख",
+   "lat": 34.2,
+   "lon": 77.6
+  },
+  {
+   "code": "LD",
+   "name_en": "Lakshadweep",
+   "name_hi": "लक्षद्वीप",
+   "lat": 10.6,
+   "lon": 72.6
+  },
+  {
+   "code": "PY",
+   "name_en": "Puducherry",
+   "name_hi": "पुदुचेरी",
+   "lat": 11.9,
+   "lon": 79.8
+  }
+ ]
+}

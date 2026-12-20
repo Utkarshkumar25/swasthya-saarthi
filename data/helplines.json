@@ -1,0 +1,19 @@
+{
+  "last_verified": null,
+  "note": "VERIFY EVERY NUMBER before launch, then set last_verified (YYYY-MM-DD). Add state-specific entries with scope = state name.",
+  "items": [
+    { "id": "emergency", "number": "112", "name_en": "National emergency", "name_hi": "राष्ट्रीय आपातकाल", "scope": "national" },
+    { "id": "ambulance", "number": "108", "name_en": "Ambulance", "name_hi": "एम्बुलेंस", "scope": "national" },
+    { "id": "mother-child", "number": "102", "name_en": "Mother and child ambulance", "name_hi": "माँ और बच्चे की एम्बुलेंस", "scope": "national" },
+    { "id": "health-advice", "number": "104", "name_en": "Health advice (state-run)", "name_hi": "स्वास्थ्य सलाह (राज्य)", "scope": "national" },
+    { "id": "tele-manas", "number": "14416", "name_en": "Tele-MANAS mental health", "name_hi": "टेली-मानस (मानसिक स्वास्थ्य)", "scope": "national" },
+    { "id": "pmjay", "number": "14555", "name_en": "Ayushman Bharat PM-JAY", "name_hi": "आयुष्मान भारत", "scope": "national" },
+    { "id": "childline", "number": "1098", "name_en": "Childline", "name_hi": "चाइल्डलाइन", "scope": "national" },
+    { "id": "women", "number": "181", "name_en": "Women helpline", "name_hi": "महिला हेल्पलाइन", "scope": "national" },
+    { "id": "women-distress", "number": "1091", "name_en": "Women in distress", "name_hi": "संकट में महिला", "scope": "national" },
+    { "id": "aids", "number": "1097", "name_en": "National AIDS helpline", "name_hi": "राष्ट्रीय एड्स हेल्पलाइन", "scope": "national" },
+    { "id": "jan-aushadhi", "number": "1800-180-8080", "name_en": "Jan Aushadhi", "name_hi": "जन औषधि", "scope": "national" },
+    { "id": "senior", "number": "14567", "name_en": "Senior citizens", "name_hi": "वरिष्ठ नागरिक", "scope": "national" }
+  ],
+  "todo": ["AIIMS poison information line: number intentionally left out. Verify and add it."]
+}
