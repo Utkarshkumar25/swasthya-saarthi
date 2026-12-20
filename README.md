@@ -30,7 +30,7 @@ Those files were not present beside the supplied HTML in Downloads when inspecte
 
 ## Run the prototype
 
-1. Put `index (4).html` and any companion JavaScript files in the same directory.
+1. Put `index.html` and any companion JavaScript files in the same directory.
 2. Open the HTML in a current browser. A local static server is preferable if browser APIs or relative file loading behave differently under `file://`.
 3. Grant location or microphone access only when you choose to use those features.
 4. Treat the triage output as a UI demonstration only. It is a keyword matcher, not a clinically validated triage system.
