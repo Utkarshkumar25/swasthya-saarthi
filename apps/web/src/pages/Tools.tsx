@@ -20,7 +20,7 @@ export function Library({ t, hi, onBack }: ToolProps) {
   return <main class={wrap}><button class="min-h-12 rounded-xl border px-4" onClick={onBack}>← {t("common.back")}</button><h1 class="text-2xl font-bold">📖 {t("nav.library")}</h1><input class="min-h-12 w-full rounded-xl border p-3" value={query} onInput={(e) => setQuery(e.currentTarget.value)} placeholder={t("library.search")} aria-label={t("library.search")} />{unavailable && <p role="status" class="rounded-xl bg-amber-100 p-3">{t("library.empty")}</p>}{items.length === 0 && !unavailable && <p class={card}>{t("library.empty")}</p>}{items.map((x) => <article class={card} key={x.id}><h2 class="text-xl font-bold">{hi ? x.name_hi : x.name_en}{Boolean(x.is_sample) && <span class="ml-2 rounded bg-amber-200 px-2 text-xs">SAMPLE</span>}</h2><p>{hi ? x.summary_hi : x.summary_en}</p>{x.prevention && <p class="mt-2">{x.prevention}</p>}{x.when_to_see_doctor && <p class="mt-2 font-semibold">{x.when_to_see_doctor}</p>}{x.source_url && <a class="underline" href={x.source_url} rel="noreferrer">{x.source_name || "Source"}</a>}</article>)}</main>;
 }
 
-export function Finder({ t, hi, onBack, loc }: ToolProps & { loc: { lat: number; lon: number } }) {
+export function Finder({ t, hi, onBack, loc }: ToolProps & { loc: { lat: number; lon: number; district: string | null; state: string } }) {
   const [items, setItems] = useState<Facility[]>([]);
   const [unavailable, setUnavailable] = useState(false);
   useEffect(() => { fetch(`/api/facilities?lat=${loc.lat}&lon=${loc.lon}`).then((r) => r.json()).then((d) => { setItems(d.items ?? []); setUnavailable(Boolean(d.unavailable)); }).catch(() => setUnavailable(true)); }, [loc.lat, loc.lon]);
@@ -43,13 +43,13 @@ export function SymptomNotes({ t, hi, onBack }: ToolProps) {
   async function send() {
     const text = draft.trim();
     if (!text || busy || !consent) return;
-    const next: ChatMessage[] = [...messages, { role: "user", content: text }].slice(-8);
+    const next: ChatMessage[] = [...messages, { role: "user" as const, content: text }].slice(-8);
     setMessages(next); setDraft(""); setBusy(true); setStatus("");
     try {
       const response = await fetch("/api/chat", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ language: hi ? "hi" : "en", messages: next }) });
       const data = await response.json() as { reply?: string; error?: string };
       if (!response.ok || !data.reply) throw new Error(data.reply || data.error || "chat_unavailable");
-      setMessages((current) => [...current, { role: "assistant", content: data.reply! }].slice(-8));
+      setMessages((current) => [...current, { role: "assistant" as const, content: data.reply! }].slice(-8));
     } catch {
       setStatus(hi ? "अभी जवाब नहीं मिला। फिर कोशिश करें या स्वास्थ्यकर्मी से संपर्क करें।" : "I couldn’t get a reply. Try again, or contact a qualified health worker.");
     } finally { setBusy(false); }
